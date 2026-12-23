@@ -88,6 +88,18 @@ A visitor is anyone with the link. A member is signed in. A reviewer checks clai
 - Given something I saved, when I delete it and confirm, then it leaves my list and its shared link stops working.
 - Failure case: If I ask for someone else's item, the app says "not found".
 
+- F20: As a member, I want to compare two saved flats so that I can choose the sunnier one.
+- Given two saved flats, when I compare them, then I see their hours of sun for the same dates side by side.
+- Failure case: If a flat uses an estimated height, the comparison says so.
+
+- F21: As a member, I want a reminder before the moon rises or a bright satellite passes so that I don't miss it.
+- Given a saved place, when I turn on a reminder, then I get a notification 15 minutes before.
+- Failure case: If notifications are blocked, the app explains how to allow them and keeps the reminder off.
+
+- F22: As a member, I want to mark an answer as right or wrong so that the matching can improve.
+- Given an answer, when I mark it, then my mark is saved and I can change it.
+- Failure case: A second mark from me replaces the first one instead of counting twice.
+
 ## Quality and access
 - N01: [metric, target, workload and measurement method]
 - Access: [who can read or change which records? How will you test it?]
