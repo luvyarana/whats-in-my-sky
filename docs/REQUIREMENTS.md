@@ -1,7 +1,9 @@
 # Requirements
 
 ## Problem
-[User, current workaround, frequency and impact. Separate observations from assumptions.]
+**User:** People in villages, small towns and hostels who see a strange light and ask about it on WhatsApp. The app also serves families waiting for the moon, city students who want to see stars, people choosing a flat, and anyone who receives a space forward.
+
+[Current workaround, frequency and impact. Separate observations from assumptions.]
 
 ## Functional requirements
 Copy this block for each action.
