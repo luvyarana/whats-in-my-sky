@@ -136,6 +136,10 @@ The numbers are targets for the first version, not measurements.
 - N05: Honesty. No answer says that a light is safe. Test with a report that matches nothing, and read every Hindi and English message before a release.
 - N06: Privacy. No member can see another member's places or history. Test every member route with a second account.
 - N07: Shared cards. No card shows an exact location. Check the link, the image and the page data of 10 cards.
+- N08: Layout. Every page works on phones and laptops, from 360 pixels wide. Check at 360, 768 and 1366 pixels.
+- N09: Slow network. The first answer appears within 5 seconds on Chrome's 3G setting, and the sky view loads only when asked. Measure three times and take the middle value.
+- N10: Language. Every screen works in Hindi and English. A fluent Hindi reader checks each screen before a release.
+- N11: Failure. With any one data source switched off, the app still answers, names what is missing and keeps what was typed. Test by switching off each source in turn.
 - Access: [who can read or change which records? How will you test it?]
 
 ## Scope
