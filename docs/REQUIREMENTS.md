@@ -133,6 +133,9 @@ The numbers are targets for the first version, not measurements.
 - N02: Speed. 95% of strange-light answers in under 2 seconds with 50 people asking at once. Test with a script that sends 50 requests at once.
 - N03: Accuracy. Planets and the Moon within 1 degree of Stellarium in 20 cases from different cities and dates. Compare them in an automatic test.
 - N04: Freshness. Every answer shows the age of its data, and satellite data is never older than 24 hours. Test by giving the app old data and checking that it stops using it.
+- N05: Honesty. No answer says that a light is safe. Test with a report that matches nothing, and read every Hindi and English message before a release.
+- N06: Privacy. No member can see another member's places or history. Test every member route with a second account.
+- N07: Shared cards. No card shows an exact location. Check the link, the image and the page data of 10 cards.
 - Access: [who can read or change which records? How will you test it?]
 
 ## Scope
