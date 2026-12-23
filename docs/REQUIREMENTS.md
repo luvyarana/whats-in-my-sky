@@ -100,6 +100,20 @@ A visitor is anyone with the link. A member is signed in. A reviewer checks clai
 - Given an answer, when I mark it, then my mark is saved and I can change it.
 - Failure case: A second mark from me replaces the first one instead of counting twice.
 
+### Reviewer
+
+- F23: As a reviewer, I want to see waiting claims, oldest first, so that none is forgotten.
+- Given waiting claims, when I open the review page, then I see each claim, when it came and how many people sent it.
+- Failure case: A visitor or member who opens this page is refused.
+
+- F24: As a reviewer, I want to publish a verdict in Hindi and English with a source so that people can trust it.
+- Given a waiting claim, when I publish a verdict with at least one source link, then people can find it by searching.
+- Failure case: If the source or one language is missing, the app doesn't publish and shows what is missing.
+
+- F25: As a reviewer, I want to correct or withdraw a verdict so that mistakes are fixed openly.
+- Given a published verdict, when I change it, then the new version is shown and the old one stays in its history.
+- Failure case: If another reviewer changed it first, I see their version before I can save mine.
+
 ## Quality and access
 - N01: [metric, target, workload and measurement method]
 - Access: [who can read or change which records? How will you test it?]
