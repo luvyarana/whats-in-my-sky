@@ -146,7 +146,7 @@ The numbers are targets for the first version, not measurements.
 - N15: Secrets. No plain passwords in the database and no keys in Git. Check both before each release.
 - N16: Credits. Every copied project and data source is listed with its licence, and the app's code is public, because the licence of Stellarium's web engine (AGPL v3) requires it. Compare that list with the code before each release.
 - N17: Night use. A dark screen with text contrast of at least 4.5 to 1. Measure with Chrome's Lighthouse.
-- Access: [who can read or change which records? How will you test it?]
+- Access: Visitors can read answers, shared cards and published verdicts. Members can read and change only their own places, flats, answers and marks. Reviewers can read waiting claims and failed matches and publish verdicts, but they can't see saved places. Test each rule by calling the API as a visitor, two different members and a reviewer.
 
 ## Scope
 - Required for v1: [items]
