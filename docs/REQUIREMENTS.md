@@ -66,6 +66,10 @@ A visitor is anyone with the link. A member is signed in. A reviewer checks clai
 - Given no matching fact check, when the search ends, then the app says "not checked yet" and offers to send the claim for review.
 - Failure case: If the same claim is already waiting, the app says so and doesn't add a second copy.
 
+- F15: As a visitor, I want to share an answer on WhatsApp so that others see the proof.
+- Given an answer, when I tap share, then the app makes a link and an image with the town, time, answer and source.
+- Failure case: If the device can't share directly, the app copies the link.
+
 ## Quality and access
 - N01: [metric, target, workload and measurement method]
 - Access: [who can read or change which records? How will you test it?]
