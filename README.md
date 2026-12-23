@@ -10,6 +10,8 @@ This web app should give people a clear answer for their own place and time, in 
 - Where can I see stars?
 - How much sun will this flat get?
 
+**Still to verify:** whether a worried person will open this app, or a link to it, before they believe the rumour. The first check is to watch five friends use it.
+
 ## Start here
 
 1. Replace bracketed prompts with your own answers. Remove the CampusFix examples before committing.
