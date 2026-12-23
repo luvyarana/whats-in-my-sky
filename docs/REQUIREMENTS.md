@@ -50,6 +50,14 @@ A visitor is anyone with the link. A member is signed in. A reviewer checks clai
 - Given a place, when I choose how far I can travel, then I see darker places with the distance to each.
 - Failure case: If nothing within that distance is darker, the app says so and suggests a longer distance.
 
+- F11: As a visitor, I want to pick a building, a floor and the side the windows face so that the sunlight answer is for that flat.
+- Given a site plan or map, when I mark the building, the buildings around it, the floor and the window side, then the app shows them in 3D for me to check.
+- Failure case: If a building has no height, the app asks for its number of floors and marks the height as an estimate.
+
+- F12: As a visitor, I want to see the hours of direct sun on any date so that I can compare summer with winter.
+- Given a marked flat, when I pick a date, then I see the hours of direct sun and when they start and end.
+- Failure case: If an outline isn't closed or the scale is missing, the app points to the problem and shows no number.
+
 ## Quality and access
 - N01: [metric, target, workload and measurement method]
 - Access: [who can read or change which records? How will you test it?]
