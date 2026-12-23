@@ -42,6 +42,14 @@ A visitor is anyone with the link. A member is signed in. A reviewer checks clai
 - Given a date within the forecast, when I open "Moon tonight", then I see the cloud forecast around moonrise and when it was updated.
 - Failure case: If there is no forecast, the app shows the times and says "cloud forecast not available".
 
+- F09: As a visitor, I want to see how dark the sky is at a place so that I know what I can see there.
+- Given a place, when I open "Stars tonight", then I see how dark it is and what I can see tonight without a telescope.
+- Failure case: If there is no darkness data for the place, the app says so and lists only the Moon and planets.
+
+- F10: As a visitor, I want to find darker places nearby so that I can go and see stars.
+- Given a place, when I choose how far I can travel, then I see darker places with the distance to each.
+- Failure case: If nothing within that distance is darker, the app says so and suggests a longer distance.
+
 ## Quality and access
 - N01: [metric, target, workload and measurement method]
 - Access: [who can read or change which records? How will you test it?]
