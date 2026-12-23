@@ -18,6 +18,22 @@ A visitor is anyone with the link. A member is signed in. A reviewer checks clai
 - Given any page, when I switch the language, then all text on the page changes and what I typed stays.
 - Failure case: If a text has no Hindi version, the app shows it in English and marks it.
 
+- F03: As a visitor, I want to describe a light by time, direction, height in the sky, brightness, colour and movement so that the app can look for it.
+- Given a chosen place, when I fill in the time and direction, then the app accepts the report. The other fields are optional.
+- Failure case: A missing direction or a time in the future shows an error beside that field, and nothing is searched.
+
+- F04: As a visitor, I want to see the most likely matches so that I know what the light probably was.
+- Given a complete report, when I ask for the answer, then I see up to three matches from planets, bright stars, the Moon, satellites and planes, with the reason for each.
+- Failure case: If satellite or plane data can't be loaded, the app names the missing source and answers from the rest.
+
+- F05: As a visitor, I want to see "no match found" when nothing fits so that I am not misled.
+- Given a report that fits nothing, when the search ends, then the app says "no match found" and lists what it can't check, such as small drones, kites and lanterns.
+- Failure case: The app never presents a weak match as certain and never says that a light is safe.
+
+- F06: As a visitor, I want to see the matched object on a sky view so that I can check it myself.
+- Given a match, when I open the sky view, then it shows the sky for that place and time with the object marked.
+- Failure case: If the phone can't draw the sky view, the app gives the direction and height as text.
+
 ## Quality and access
 - N01: [metric, target, workload and measurement method]
 - Access: [who can read or change which records? How will you test it?]
