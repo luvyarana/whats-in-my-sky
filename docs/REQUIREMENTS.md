@@ -9,6 +9,10 @@
 - Strange lights: police in UP got [at least 1,300 calls](https://theprint.in/ground-reports/sleepless-in-western-up-everybody-is-panicking-about-drones/2724418) about "drones" between June and early August 2025. Most had no basis, people were beaten and one man was killed.
 - Strange lights: in Bihar, reported drones were [Starlink satellites](https://www.tribuneindia.com/news/india/drone-like-objects-seen-in-bihar-turn-out-to-be-starlink-satellites).
 - Strange lights: the Indian Army logged [329 sightings](https://www.ibtimes.co.in/mistaken-identity-indian-army-spends-6-months-tracking-039chinese-spy-drones039-but-finds-they-were-planets-495172) of suspected spy drones that were Jupiter and Venus.
+- Space news: NASA had to deny a viral claim that [Earth would lose gravity for seven seconds](https://www.yahoo.com/news/articles/fact-check-posts-citing-nasa-110000505.html).
+- Moon: on Karwa Chauth 2026, [clouds threatened the moon sighting in Delhi](https://www.oneindia.com/lifestyle/what-to-do-if-the-moon-is-not-visible-due-to-clouds-on-karwa-chauth-2026-8245529.html).
+- Stars: only [6 of 50 Indian cities](https://www.newsbytesapp.com/news/india/new-study-6-of-50-indian-cities-see-milky-way/tldr) in a study are dark enough to see the Milky Way.
+- Sun in a flat: [Shadowmap](https://shadowmap.org/solutions/shadowmap-home/home-seeker) shows sunlight in flats, but it doesn't list India for its detailed buildings.
 
 [Assumptions, kept separate from the observations.]
 
