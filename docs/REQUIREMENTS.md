@@ -114,6 +114,18 @@ A visitor is anyone with the link. A member is signed in. A reviewer checks clai
 - Given a published verdict, when I change it, then the new version is shown and the old one stays in its history.
 - Failure case: If another reviewer changed it first, I see their version before I can save mine.
 
+- F26: As a reviewer, I want to see lights that got "no match found" or were marked wrong so that I can improve the matching.
+- Given such reports, when I open the list, then I see the town, time, description and the answer given.
+- Failure case: The list never shows who sent a report or their exact location.
+
+- F27: As a reviewer, I want to see when each data source was last updated so that I notice old data.
+- Given the data page, when I open it, then each source shows its last update and its last error.
+- Failure case: A source older than its limit is marked as old, and answers stop using it.
+
+- F28: As a reviewer, I want to hide abusive or personal content so that shared pages stay decent.
+- Given a reported item, when I hide it and give a reason, then visitors no longer see it and the action is recorded.
+- Failure case: Without a reason, the item isn't hidden.
+
 ## Quality and access
 - N01: [metric, target, workload and measurement method]
 - Access: [who can read or change which records? How will you test it?]
