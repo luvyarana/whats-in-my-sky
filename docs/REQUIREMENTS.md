@@ -58,6 +58,14 @@ A visitor is anyone with the link. A member is signed in. A reviewer checks clai
 - Given a marked flat, when I pick a date, then I see the hours of direct sun and when they start and end.
 - Failure case: If an outline isn't closed or the scale is missing, the app points to the problem and shows no number.
 
+- F13: As a visitor, I want to paste a space claim or link so that I can see if it has been checked.
+- Given a claim, when I search, then I see matching fact checks with the verdict, publisher, date and link.
+- Failure case: If the box is empty or the link can't be opened, the app asks me to type the claim.
+
+- F14: As a visitor, I want to send an unchecked claim for review so that someone checks it.
+- Given no matching fact check, when the search ends, then the app says "not checked yet" and offers to send the claim for review.
+- Failure case: If the same claim is already waiting, the app says so and doesn't add a second copy.
+
 ## Quality and access
 - N01: [metric, target, workload and measurement method]
 - Access: [who can read or change which records? How will you test it?]
