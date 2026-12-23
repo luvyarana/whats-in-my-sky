@@ -140,6 +140,12 @@ The numbers are targets for the first version, not measurements.
 - N09: Slow network. The first answer appears within 5 seconds on Chrome's 3G setting, and the sky view loads only when asked. Measure three times and take the middle value.
 - N10: Language. Every screen works in Hindi and English. A fluent Hindi reader checks each screen before a release.
 - N11: Failure. With any one data source switched off, the app still answers, names what is missing and keeps what was typed. Test by switching off each source in turn.
+- N12: Cost. The first version runs on free hosting and free data. Check the hosting bill every month.
+- N13: Growth. A new kind of object or a new language needs changes in at most three existing files. Count them when meteor showers are added.
+- N14: Verdicts. Only reviewers can publish or change a verdict, and every change is recorded. Test with a visitor, a member and a reviewer.
+- N15: Secrets. No plain passwords in the database and no keys in Git. Check both before each release.
+- N16: Credits. Every copied project and data source is listed with its licence, and the app's code is public, because the licence of Stellarium's web engine (AGPL v3) requires it. Compare that list with the code before each release.
+- N17: Night use. A dark screen with text contrast of at least 4.5 to 1. Measure with Chrome's Lighthouse.
 - Access: [who can read or change which records? How will you test it?]
 
 ## Scope
