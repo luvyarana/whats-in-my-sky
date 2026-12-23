@@ -5,7 +5,12 @@
 
 **Current workaround:** They guess, ask on WhatsApp or search for "bright light in the sky". The right answers are spread across sky maps, flight trackers, weather sites and fact-check pages, and most of these expect you to know what you are looking for.
 
-[Frequency and impact. Separate observations from assumptions.]
+**Frequency and impact, with sources:**
+- Strange lights: police in UP got [at least 1,300 calls](https://theprint.in/ground-reports/sleepless-in-western-up-everybody-is-panicking-about-drones/2724418) about "drones" between June and early August 2025. Most had no basis, people were beaten and one man was killed.
+- Strange lights: in Bihar, reported drones were [Starlink satellites](https://www.tribuneindia.com/news/india/drone-like-objects-seen-in-bihar-turn-out-to-be-starlink-satellites).
+- Strange lights: the Indian Army logged [329 sightings](https://www.ibtimes.co.in/mistaken-identity-indian-army-spends-6-months-tracking-039chinese-spy-drones039-but-finds-they-were-planets-495172) of suspected spy drones that were Jupiter and Venus.
+
+[Assumptions, kept separate from the observations.]
 
 ## Functional requirements
 Copy this block for each action.
