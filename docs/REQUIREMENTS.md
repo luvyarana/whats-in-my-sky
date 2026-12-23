@@ -14,7 +14,12 @@
 - Stars: only [6 of 50 Indian cities](https://www.newsbytesapp.com/news/india/new-study-6-of-50-indian-cities-see-milky-way/tldr) in a study are dark enough to see the Milky Way.
 - Sun in a flat: [Shadowmap](https://shadowmap.org/solutions/shadowmap-home/home-seeker) shows sunlight in flats, but it doesn't list India for its detailed buildings.
 
-[Assumptions, kept separate from the observations.]
+**Assumptions, not checked yet:**
+- A worried person will open this app or a link to it. Check: watch five friends use it.
+- Most strange lights are planets, stars, satellites or planes. Many in the UP cases were kites, lanterns or pigeons. Check: count how often the app says "no match found".
+- People can give a rough time and direction. Check: ask five friends to describe Jupiter, then compare with its real position.
+- One app can hold five features. Check: build the strange light first, then add the others.
+- Free data is good enough for India. Check: measure ten buildings and look at planes over three cities.
 
 ## Functional requirements
 Copy this block for each action.
