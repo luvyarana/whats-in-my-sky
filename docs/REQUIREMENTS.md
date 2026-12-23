@@ -127,7 +127,12 @@ A visitor is anyone with the link. A member is signed in. A reviewer checks clai
 - Failure case: Without a reason, the item isn't hidden.
 
 ## Quality and access
-- N01: [metric, target, workload and measurement method]
+The numbers are targets for the first version, not measurements.
+
+- N01: Capacity. 500 registered users in the first month, and 100 people checking the same light within 10 minutes. Test with a script that sends 100 reports in 10 minutes.
+- N02: Speed. 95% of strange-light answers in under 2 seconds with 50 people asking at once. Test with a script that sends 50 requests at once.
+- N03: Accuracy. Planets and the Moon within 1 degree of Stellarium in 20 cases from different cities and dates. Compare them in an automatic test.
+- N04: Freshness. Every answer shows the age of its data, and satellite data is never older than 24 hours. Test by giving the app old data and checking that it stops using it.
 - Access: [who can read or change which records? How will you test it?]
 
 ## Scope
