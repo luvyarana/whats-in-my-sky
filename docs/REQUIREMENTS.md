@@ -70,6 +70,24 @@ A visitor is anyone with the link. A member is signed in. A reviewer checks clai
 - Given an answer, when I tap share, then the app makes a link and an image with the town, time, answer and source.
 - Failure case: If the device can't share directly, the app copies the link.
 
+### Member
+
+- F16: As a member, I want to register, log in and log out so that my saved things stay mine.
+- Given a new email and a valid password, when I register, then my account is created and I am logged in.
+- Failure case: A wrong email and a wrong password show the same message, so nobody can find out who has an account.
+
+- F17: As a member, I want to save places so that I don't enter them again.
+- Given I am logged in, when I save a place with a name, then it appears in my list.
+- Failure case: If I am logged out, the app asks me to log in and keeps the place I picked.
+
+- F18: As a member, I want to save answers and see my history so that I can return to them.
+- Given an answer, when I save it, then it appears in my history, newest first.
+- Failure case: If saving fails, the answer stays on the screen and I can try again.
+
+- F19: As a member, I want to edit or delete my saved places and answers so that I control my data.
+- Given something I saved, when I delete it and confirm, then it leaves my list and its shared link stops working.
+- Failure case: If I ask for someone else's item, the app says "not found".
+
 ## Quality and access
 - N01: [metric, target, workload and measurement method]
 - Access: [who can read or change which records? How will you test it?]
