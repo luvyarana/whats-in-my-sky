@@ -1,6 +1,8 @@
 # What's in my sky?
 
-[Who faces the problem? What happens today? What should change?]
+People in villages, small towns and hostels who see a strange light in the sky have no trustworthy way to find out what it was. Today they guess, ask on WhatsApp or search for "bright light in the sky". Rumours fill the gap. Between June and early August 2025, police in UP got [at least 1,300 calls](https://theprint.in/ground-reports/sleepless-in-western-up-everybody-is-panicking-about-drones/2724418) about "drones". Most had no basis, people were beaten and one man was killed.
+
+[What should change?]
 
 ## Start here
 
