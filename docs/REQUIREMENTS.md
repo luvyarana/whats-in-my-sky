@@ -34,6 +34,14 @@ A visitor is anyone with the link. A member is signed in. A reviewer checks clai
 - Given a match, when I open the sky view, then it shows the sky for that place and time with the object marked.
 - Failure case: If the phone can't draw the sky view, the app gives the direction and height as text.
 
+- F07: As a visitor, I want to see moonrise, moonset and the direction so that I know when and where to look.
+- Given a place and a date, when I open "Moon tonight", then I see the times in local time and the direction.
+- Failure case: If the Moon doesn't rise on that date, the app says so and gives the next moonrise.
+
+- F08: As a visitor, I want to see the chance of spotting the moon so that I can plan.
+- Given a date within the forecast, when I open "Moon tonight", then I see the cloud forecast around moonrise and when it was updated.
+- Failure case: If there is no forecast, the app shows the times and says "cloud forecast not available".
+
 ## Quality and access
 - N01: [metric, target, workload and measurement method]
 - Access: [who can read or change which records? How will you test it?]
