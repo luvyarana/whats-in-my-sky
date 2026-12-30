@@ -213,6 +213,8 @@ All three are far below 2 seconds, so speed doesn't decide this. The test ran on
 
 Both are fast enough, and both keep the rule. The difference is in the last two rows. PostgreSQL's [foreign keys](https://www.postgresql.org/docs/current/ddl-constraints.html) stop broken links and delete a member's data with the member. In MongoDB our own code must do that every time.
 
+MongoDB could keep a member's places inside the member's own record, so they would go together. Answers keep growing, so they would still need their own collection.
+
 The test ran on one computer. A hosted database will be slower.
 
 **Choice:** PostgreSQL, from version 2. Our facts point to each other, and forgetting to delete someone's saved places would break their privacy.
