@@ -62,7 +62,7 @@ Version 1 is F01 to F05. Each part has a decision, an open question or a reason 
 | Monitoring | Decision | Log each error, each data source that fails, and how many answers are "no match found". Never log the place or the description. Check the log once a day while friends test. | The count checks an assumption in the [problem](REQUIREMENTS.md#problem), and a log without places protects people's privacy. |
 
 **Which choices depend on each other:**
-- The page and the server depend only on the request and the answer they agree on. The page sends place, time, direction and the other details. The server returns up to three matches with reasons, or "no match found". Either side can be replaced if this stays the same. If the match is worked out on the phone, the server sends the satellite data instead of the matches.
+- The page and the server depend only on the request and the answer they agree on. The page sends place, time, direction and the other details. The server returns up to three matches with reasons, or "no match found". Either side can be replaced if this stays the same.
 - Hosting and cache do depend on each other, because the host decides where saved data can be kept.
 - The database and login depend on version 2. Adding them should not change the page for F01 to F05.
 
