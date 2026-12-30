@@ -69,6 +69,8 @@ To the member, both look the same: they tapped "Save" and nothing happened. The 
 
 The 10 seconds is our first guess. It is twice the 5 seconds allowed for a slow network (N09).
 
+**Planned test:** build a small copy of this request with PostgreSQL, then break it on purpose. Expected: a retry never makes a second answer, and a failed save leaves nothing behind.
+
 [Next part of the request path.]
 
 ## Data model
