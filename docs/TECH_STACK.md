@@ -241,6 +241,7 @@ Each extra tool is one more thing to set up, pay for and repair. So we add one o
 |---|---|---|---|
 | Redis | All copies of our server could share the satellite data, and one count of place searches. | Use the host's own cache. On Vercel it is [shared between requests, free up to a limit, and holds up to 2 MB for each item](https://vercel.com/docs/runtime-cache). | The log shows more than one satellite download in 2 hours, or OpenStreetMap refuses a search because we asked too often. |
 | WebSockets | Showing a satellite move across the sky, live | The person asks once and gets one answer. They ask again if they want a new one. | Friends keep pressing the button to follow a moving light. Reminders (F21) are not a reason, because they must arrive when the page is closed. |
+| Kafka | Several services could each read every report. | We have one app. From version 2, a table keeps the answers that reviewers need (F26). | At least three separate services need the same reports, and one of them must read old reports again. |
 
 [Next tool in the list.]
 
