@@ -278,7 +278,9 @@ The middle search took 12 milliseconds. Five forwards that nobody had checked go
 
 We wrote these forwards ourselves, so real ones will be harder.
 
-[Next part of the search test.]
+**Choice:** version 1 uses none of these ten tools. When we build F13, a reviewer also stores each claim in Hindi with English letters.
+
+**Not checked yet:** if the full satellite list fits in the 2 MB limit. Vercel may also remove saved data early, so the log must count the downloads.
 
 ### When to reconsider
 - Finding planets and the Moon: if the two options differ by more than 1 degree in any test, or if the sky view becomes a must-have and has to load first.
