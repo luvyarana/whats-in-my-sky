@@ -196,6 +196,12 @@ All three are far below 2 seconds, so speed doesn't decide this. The test ran on
 - In PostgreSQL, the claim and the version number together must be unique. The second save is refused, and that reviewer sees the first one's version.
 - In MongoDB, the versions sit inside the claim. The save goes through only if the version number hasn't changed.
 
+**Planned test:** put the same data in both databases: 500 members (N01), 2,500 places, 50,000 answers and 2,000 claims. Then:
+1. Run the three queries.
+2. Let two reviewers save version 2 of the same verdict at the same moment, 100 times. Expected: 100 saved and 100 refused.
+3. Save an answer for a place that doesn't exist. Expected: refused.
+4. Delete a member. Expected: none of their places or answers stay behind (F19, N06).
+
 [Next part of the database.]
 
 ### When to reconsider
