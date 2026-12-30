@@ -258,6 +258,7 @@ Each extra tool is one more thing to set up, pay for and repair. So we add one o
 | Tool | Strongest reason for us | What we do instead | What would make us add it |
 |---|---|---|---|
 | AI model | People could describe a light in their own words. | A form with choices for direction, height, brightness, colour and movement (F03) | At least two of our five friends can't describe Jupiter with the form. Then test the AI on 20 descriptions, and check that it never says a light is safe (N05). |
+| Vector database | Finding forwards that mean the same thing but use different words (F13) | The same PostgreSQL search | The search misses more than 4 of the 20 real forwards, and the missed ones share few words with our fact check. |
 
 [Next tool in the list.]
 
