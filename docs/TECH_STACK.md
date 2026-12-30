@@ -135,6 +135,8 @@ Plain HTML and JavaScript is the best choice for version 1 alone. We don't choos
 
 The 30 degrees is our first guess. Check it by asking five friends to point out where Jupiter was.
 
+The form checks the details too, but anyone can send a request without the form. So the server refuses a report with no place or direction, with a time in the future, or with a time that has no time zone. It says which field is wrong.
+
 [Next part of the backend.]
 
 ### When to reconsider
