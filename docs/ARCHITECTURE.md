@@ -52,6 +52,13 @@ This request goes all the way to the database and back (F18). `POST /api/answers
 | 7. Server to phone | It returns 201 with the saved answer. | The answer is saved, but the phone doesn't know. |
 | 8. Phone | It shows "Saved", and only now. | The member can find the answer in their history. |
 
+### A failed save or a lost reply?
+To the member, both look the same: they tapped "Save" and nothing happened. The phone can't tell them apart alone, so it sends the same request ID again. The server's reply then shows which one happened.
+
+- The phone makes the ID once for each answer, and keeps it until a reply comes.
+- The database allows each ID only once for each member.
+- If the server already has that ID, it returns the saved answer and doesn't save another one.
+
 [Next part of the request path.]
 
 ## Data model
