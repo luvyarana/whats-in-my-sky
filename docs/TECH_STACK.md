@@ -84,6 +84,16 @@ Version 1 is F01 to F05. Each part has a decision, an open question or a reason 
 
 **Planned test:** Build the same small form in all three ways, in Hindi and English, with the match worked out on the server. Open each one on Chrome's slow 3G setting, three times, and take the middle value. Expected: an answer within 5 seconds (N09).
 
+**Result on 30 December 2026** (React 19.3, Vite 8.4, Next.js 16.5):
+
+| Check | HTML and JavaScript | React with Vite | Next.js |
+|---|---|---|---|
+| Download, compressed | 2 KB | 69 KB | 143 KB |
+| Form on the screen | 2.0 seconds | 5.4 seconds | 2.1 seconds |
+| Answer, if the button is tapped at once | 4.2 seconds | 8.2 seconds | 6.5 seconds |
+| Answer, if the button is tapped after the page has fully loaded | 2.1 seconds | 2.3 seconds | 2.1 seconds |
+| Shared answer on the screen | 2.0 seconds | Not tested | 2.1 seconds |
+
 [Next part of the frontend.]
 
 ### When to reconsider
