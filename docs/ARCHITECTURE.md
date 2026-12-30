@@ -44,6 +44,14 @@ This request goes all the way to the database and back (F18). `POST /api/answers
 | 4. Server: what was it? | It works out the match again from the report, so nobody can save a made-up answer. | If a data source is missing, it saves the answer from the rest and names the missing source. |
 | 5. Database | It saves the answer and its place together. | 503. Neither one is saved. |
 
+**On the way back:**
+
+| Stage | What happens | If it fails here |
+|---|---|---|
+| 6. Database to server | It confirms the save and gives the answer its number. | The server can't be sure, so it says "try again". The request ID makes that safe. |
+| 7. Server to phone | It returns 201 with the saved answer. | The answer is saved, but the phone doesn't know. |
+| 8. Phone | It shows "Saved", and only now. | The member can find the answer in their history. |
+
 [Next part of the request path.]
 
 ## Data model
