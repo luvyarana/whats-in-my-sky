@@ -28,6 +28,17 @@ A simpler option is a link to Stellarium's website. It costs nothing, but the pe
 1. Work out the positions in 20 Indian cities, each on a different date and time, with both options. Compare the Moon and the five bright planets when they are above the horizon. Expected: less than 1 degree apart.
 2. Open a small page for each option in Chrome, on its slow 3G setting, and time the first answer. Do it three times and take the middle value. Expected: under 5 seconds.
 
+**Result on 30 December 2026:**
+
+| Check | Stellarium Web Engine | astronomy-engine | Target |
+|---|---|---|---|
+| Biggest difference between the two, 40 positions in 20 cities | 0.02 degrees | 0.02 degrees | Under 1 degree |
+| Time to work out all six objects | Under 1 millisecond | Under 1 millisecond | None set |
+| Download, compressed | 609 KB | 47 KB | None set |
+| First answer on slow 3G, middle of three | 18.3 seconds | 4.99 seconds | Under 5 seconds |
+
+Both are accurate enough. Only astronomy-engine meets the 3G target, and it has almost no time to spare. The first page must stay very small, or the server must work out the answer.
+
 [Link a source, describe the experiment and record its result. Mark untested assumptions.]
 
 [What would cause you to reconsider? Link the decision record.]
