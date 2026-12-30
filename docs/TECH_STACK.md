@@ -157,6 +157,17 @@ The form checks the details too, but anyone can send a request without the form.
 | Node.js with Express | The same language, and full control over long tasks | A second app to host and connect, plus login, roles and the review page |
 | Django | Login, roles and an [admin page for trusted staff](https://docs.djangoproject.com/en/6.1/ref/contrib/admin/), which suits reviewers (F23 to F28) | A second app, in a second language |
 
+**Test:** the same rule was written for all three. Each one got the same six reports, then 50 reports at once, ten times. Each report checked six objects and 160 satellites. Expected: the same answers, and 95% of them in under 2 seconds (N02).
+
+**Result on 30 December 2026** (Next.js 16.5, Express 5.3, Django 6.1):
+
+| Check | Next.js | Express | Django |
+|---|---|---|---|
+| Six reports: Jupiter, no direction, future time, no time zone, wrong time zone, empty sky | Same answers | Same answers | Same answers |
+| 50 at once, 95% answered within | 0.11 seconds | 0.05 seconds | 0.06 seconds |
+
+All three are far below 2 seconds, so speed doesn't decide this. The test ran on one computer, with copies of one satellite's data and no downloads. A real host will be slower.
+
 [Next part of the backend.]
 
 ### When to reconsider
