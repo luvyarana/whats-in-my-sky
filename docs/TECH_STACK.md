@@ -137,6 +137,13 @@ The 30 degrees is our first guess. Check it by asking five friends to point out 
 
 The form checks the details too, but anyone can send a request without the form. So the server refuses a report with no place or direction, with a time in the future, or with a time that has no time zone. It says which field is wrong.
 
+**It can fail in two ways:**
+
+1. **The server reads the time in the wrong time zone.**
+   - What we would see: a light seen in the east at 10:30 PM is named Venus instead of Jupiter. This happened in our test when the same clock time was read as UTC, which is 5 hours 30 minutes behind India.
+   - How to debug it: send the demo report on our own computer and print the time the server used. 10:30 PM in India must become 5:00 PM UTC. Then check the same place and time in Stellarium.
+   - How to prevent it: refuse a time without a time zone, and run the tests with the server set to UTC.
+
 [Next part of the backend.]
 
 ### When to reconsider
