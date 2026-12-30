@@ -249,6 +249,7 @@ Each extra tool is one more thing to set up, pay for and repair. So we add one o
 | Tool | Strongest reason for us | What we do instead | What would make us add it |
 |---|---|---|---|
 | Docker | From version 2, everyone would get the same PostgreSQL. | Write the versions and the setup commands in the README. | The setup fails on two computers because their versions are different, or our host asks for it. |
+| Microservices | The sunlight sum (F12) may be slow, and could run on its own. | One app, with the matching rule in its own file. | One feature makes strange-light answers slower than 2 seconds (N02), even after we improve it. |
 
 [Next tool in the list.]
 
