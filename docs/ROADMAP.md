@@ -70,4 +70,12 @@ The script works without these, so each one needs a reason to stay in the releas
 - [ ] A made-up light that fits nothing gives "no match found" in Hindi and English.
 
 ## Later versions
-[Feature, user benefit and evidence needed to prioritise it.]
+In this order. The aim is to have versions 2 to 5 working before the camp's projects close on 22 January 2027.
+
+| Version | Feature | User benefit | Evidence needed first |
+|---|---|---|---|
+| 2 | Moon tonight, accounts and feedback: F07, F08, F16 to F19, F22, F26, F27 | People know when and where to look for the moon, and can keep their answers. | Version 1 is complete, and moonrise matches a published time for three cities. |
+| 3 | Stars tonight: F09, F10 | City people find out what they can see and where to go. | The darkness level looks right for two places I know. |
+| 4 | Sun in a flat: F11, F12, F20 | People choosing a flat can compare sunlight before they pay. | The app's hours of sun match one real window on a sunny day. |
+| 5 | Space news: F13, F14, F23, F24, F25, F28 | People can check a forward before they share it. | 20 real space forwards are collected, with a count of how many already have a fact check. |
+| After the camp | Reminders: F21 | People don't miss a moonrise or a bright satellite. | People come back to the app more than once. |
