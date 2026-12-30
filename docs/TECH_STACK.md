@@ -287,5 +287,6 @@ We wrote these forwards ourselves, so real ones will be harder.
 - Frontend: if friends often tap before the page has loaded, or if the project stops at version 1. Then use plain HTML and JavaScript.
 - Backend: move to Express if a task takes too long for the host. Look at Django again before version 5, if building the review page ourselves would take more than a few days.
 - Database: look at MongoDB again if most saved data turns out to be separate documents that never point to each other.
+- Extra tools: add one only when its sign in the last column of its table appears. Try the simpler way first, and write down the result.
 
 [Reasons to reconsider the other choices. Link the decision record.]
