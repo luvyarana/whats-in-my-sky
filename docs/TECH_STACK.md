@@ -22,6 +22,8 @@
 
 A simpler option is a link to Stellarium's website. It costs nothing, but the person must already know which object to look for, so it doesn't answer F04.
 
+**What the sources say:** astronomy-engine's README says it is accurate to within 1 arcminute, which is about 0.02 degrees. Stellarium Web Engine's README describes a sky renderer for web pages and gives no accuracy figure.
+
 [Link a source, describe the experiment and record its result. Mark untested assumptions.]
 
 [What would cause you to reconsider? Link the decision record.]
