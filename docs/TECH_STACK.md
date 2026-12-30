@@ -39,6 +39,10 @@ A simpler option is a link to Stellarium's website. It costs nothing, but the pe
 
 Both are accurate enough. Only astronomy-engine meets the 3G target, and it has almost no time to spare. The first page must stay very small, or the server must work out the answer.
 
-[Link a source, describe the experiment and record its result. Mark untested assumptions.]
+**Assumptions, not tested yet:**
+- A cheap phone is fast enough. The test ran in Chromium on a Linux computer.
+- A real server is as fast as the test. The pages came from the same computer, so a real one will add time.
+- Bright stars and satellites can be matched as well as planets. This test left them out.
+- Stellarium's web engine gives the same positions as the Stellarium desktop app.
 
 [What would cause you to reconsider? Link the decision record.]
