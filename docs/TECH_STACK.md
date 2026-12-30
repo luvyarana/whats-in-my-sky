@@ -72,6 +72,14 @@ Version 1 is F01 to F05. Each part has a decision, an open question or a reason 
 - Shared answers and fact checks are public. Search engines matter a little for fact checks, but the WhatsApp preview matters more.
 - Saved places, history and the review page are private, and their lists change often. They start in version 2.
 
+**Options:**
+
+| Option | What we gain | What we give up |
+|---|---|---|
+| HTML and JavaScript | The smallest page, with no build step | We update every part of the screen ourselves, which gets hard with maps, saved lists and flat comparison. |
+| React with Vite | React for changing lists and forms | The browser gets an empty page first, so nothing shows until the JavaScript arrives. Shared links need extra work on the server. |
+| Next.js | React, and the server sends a ready page. Public and private pages live in one app. | The largest download, and we must decide what runs on the server. |
+
 [Next part of the frontend.]
 
 ### When to reconsider
