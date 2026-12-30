@@ -71,7 +71,17 @@ The 10 seconds is our first guess. It is twice the 5 seconds allowed for a slow 
 
 **Planned test:** build a small copy of this request with PostgreSQL, then break it on purpose. Expected: a retry never makes a second answer, and a failed save leaves nothing behind.
 
-[Next part of the request path.]
+**Result on 30 December 2026** (PostgreSQL 16):
+
+| What we broke | Replies | Saved |
+|---|---|---|
+| Lost the reply, then tried again with the same ID | None, then 200 | 1 answer |
+| Lost the reply, then tried again with no ID | None, then 201 | 2 answers, which is the bug we want to avoid |
+| Ten taps at the same moment, same ID | One 201 and nine 200 | 1 answer |
+| Turned the database off, then on, and tried again | 503, then 201 | 1 answer |
+| Saved the place, then the answer failed | 503 | Nothing, because the place was undone too |
+
+The test ran on one computer. A real phone on a weak network is not tested yet.
 
 ## Data model
 | Entity | Primary key | Foreign keys | Constraints |
