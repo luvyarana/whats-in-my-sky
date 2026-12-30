@@ -64,7 +64,10 @@ The script works without these, so each one needs a reason to stay in the releas
 - Satellites in F04: keep them, because Starlink satellites were reported as drones in Bihar.
 - Planes in F04: add them last. Free live data covers only a light the person can see right now, not one from last night.
 
-[Requirement IDs and demonstration that proves it works.]
+### Version 1 is complete when
+- [ ] The demo script runs from start to end without help.
+- [ ] Five friends say what they think Jupiter is, use the app, then name it again. At least four get it right after using it.
+- [ ] A made-up light that fits nothing gives "no match found" in Hindi and English.
 
 ## Later versions
 [Feature, user benefit and evidence needed to prioritise it.]
