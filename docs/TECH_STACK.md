@@ -149,6 +149,14 @@ The form checks the details too, but anyone can send a request without the form.
    - How to debug it: look in the log for the failed source and the time of the last download. Then open the CelesTrak link once by hand. An error 403 usually means [we asked too often](https://celestrak.org/usage-policy.php).
    - How to prevent it: name the missing source in the answer (N11), and stop using data older than 24 hours (N04).
 
+**Options:**
+
+| Option | What it gives us | What is left to us |
+|---|---|---|
+| Next.js server code | One app, one language and one place to host | Login, roles and the review page. Its own guide says it is [not a full backend replacement](https://nextjs.org/docs/app/guides/backend-for-frontend). |
+| Node.js with Express | The same language, and full control over long tasks | A second app to host and connect, plus login, roles and the review page |
+| Django | Login, roles and an [admin page for trusted staff](https://docs.djangoproject.com/en/6.1/ref/contrib/admin/), which suits reviewers (F23 to F28) | A second app, in a second language |
+
 [Next part of the backend.]
 
 ### When to reconsider
