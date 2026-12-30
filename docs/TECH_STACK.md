@@ -174,6 +174,17 @@ All three are far below 2 seconds, so speed doesn't decide this. The test ran on
 
 **Cost:** on some hosts, one request [can't share memory with the next](https://nextjs.org/docs/app/guides/backend-for-frontend), so the saved satellite data needs a proper place to live. That depends on the host we pick.
 
+### The database
+**When we need it:** from version 2, when members start saving places and answers. Version 1 has no database.
+
+**How the facts are related:**
+- One member has many places, and one place has many answers.
+- One claim is sent by many people, and its verdict can have many versions.
+- These must be unique: a member's email, one mark per member for each answer (F22), and each version number of a verdict.
+- The details of an answer will change most often, because each kind of object has different facts.
+
+[Next part of the database.]
+
 ### When to reconsider
 - Finding planets and the Moon: if the two options differ by more than 1 degree in any test, or if the sky view becomes a must-have and has to load first.
 - Frontend: if friends often tap before the page has loaded, or if the project stops at version 1. Then use plain HTML and JavaScript.
