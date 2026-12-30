@@ -94,7 +94,7 @@ Version 1 is F01 to F05. Each part has a decision, an open question or a reason 
 | Answer, if the button is tapped after the page has fully loaded | 2.1 seconds | 2.3 seconds | 2.1 seconds |
 | Shared answer on the screen | 2.0 seconds | Not tested | 2.1 seconds |
 
-**Choice:** Next.js. The app mixes public answers with private lists, and both the form and a shared answer show in about 2 seconds.
+**Choice:** Next.js ([scored below](#scoring-the-frontend-choice)). The app mixes public answers with private lists, and both the form and a shared answer show in about 2 seconds.
 
 **Its weak point:** if someone taps the button as soon as the form appears, the answer takes 6.5 seconds and misses N09. We expect people to need longer than that to fill in the form. That is an assumption, so time five friends filling it in.
 
