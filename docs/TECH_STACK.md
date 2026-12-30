@@ -5,6 +5,7 @@
 | Frontend | [interaction] | [A vs B] | [choice] | [cost] |
 | Backend | [rule] | [A vs B] | [choice] | [cost] |
 | Database | [data relationship] | [A vs B] | [choice] | [cost] |
+| Additional tools: planets and the Moon | F04, N03, N09: positions within 1 degree, first answer within 5 seconds on 3G | astronomy-engine vs Stellarium Web Engine | astronomy-engine to find the match. Stellarium Web Engine stays the plan for the sky view (F06), loaded only when asked. | Two tools instead of one, and a separate list of bright stars |
 | Additional tools | [specific need] | [include doing without] | [choice or defer] | [cost] |
 
 ## Evidence
