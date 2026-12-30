@@ -125,5 +125,6 @@ Plain HTML and JavaScript is the best choice for version 1 alone. We don't choos
 
 ### When to reconsider
 - Finding planets and the Moon: if the two options differ by more than 1 degree in any test, or if the sky view becomes a must-have and has to load first.
+- Frontend: if friends often tap before the page has loaded, or if the project stops at version 1. Then use plain HTML and JavaScript.
 
 [Reasons to reconsider the other choices. Link the decision record.]
