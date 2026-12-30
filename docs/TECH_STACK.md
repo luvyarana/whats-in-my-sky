@@ -215,6 +215,10 @@ Both are fast enough, and both keep the rule. The difference is in the last two 
 
 The test ran on one computer. A hosted database will be slower.
 
+**Choice:** PostgreSQL, from version 2. Our facts point to each other, and forgetting to delete someone's saved places would break their privacy.
+
+**Cost:** we must plan each change to the tables. Details that differ between a planet and a satellite can go in one JSON column, so a new kind of object doesn't need new tables.
+
 [Next part of the database.]
 
 ### When to reconsider
