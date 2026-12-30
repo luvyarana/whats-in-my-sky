@@ -168,4 +168,10 @@ The numbers are targets for the first version, not measurements.
 
 ## Scope
 - Required for v1: F01 to F05. F06 and F15 are included if the required ones work. The [roadmap](ROADMAP.md) gives the reasons and the demo script.
-- Deferred: [items and reasons]
+- Deferred:
+  - F07 and F08, because the first journey works without the moon page. They are first in line if time remains.
+  - F09 and F10, because they need sky darkness data.
+  - F11, F12 and F20, because they need a screen for marking buildings.
+  - F13, F14, F23, F24, F25 and F28, because they need accounts and a reviewer.
+  - F16 to F19, F22, F26 and F27, because a visitor gets the answer without an account.
+  - F21, because reminders help only people who come back.
