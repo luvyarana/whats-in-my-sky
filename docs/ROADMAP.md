@@ -56,6 +56,14 @@ It uses only the must-have features. The light is Jupiter, and the date is fixed
 | 0:45 | Change the report to a very bright light in the north that moves in circles (F05). | "No match found", and what the app can't check |
 | 0:55 | Say: "It tells you what it knows, and it never says a light is safe." | The same page |
 
+### Review list
+The script works without these, so each one needs a reason to stay in the release.
+
+- F06 and F15: build them after the must-have features work.
+- F07 and F08: start them only if the first release is finished early.
+- Satellites in F04: keep them, because Starlink satellites were reported as drones in Bihar.
+- Planes in F04: add them last. Free live data covers only a light the person can see right now, not one from last night.
+
 [Requirement IDs and demonstration that proves it works.]
 
 ## Later versions
