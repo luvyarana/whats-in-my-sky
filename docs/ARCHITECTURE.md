@@ -1,7 +1,7 @@
 # Architecture and data
 
 ## User journey
-[Actor and goal] → [action] → [confirmation] → [later follow-up]
+A visitor wants to know what a strange light was → sets the place, time and direction → sees the most likely match with the reason, or "no match found" → from version 2, a member saves the answer and later marks it right or wrong
 
 ## Request path
 1. Client: [screen, inputs, pending and error states]
