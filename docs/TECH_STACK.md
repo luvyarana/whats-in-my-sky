@@ -24,6 +24,10 @@ A simpler option is a link to Stellarium's website. It costs nothing, but the pe
 
 **What the sources say:** astronomy-engine's README says it is accurate to within 1 arcminute, which is about 0.02 degrees. Stellarium Web Engine's README describes a sky renderer for web pages and gives no accuracy figure.
 
+**Planned test:**
+1. Work out the positions in 20 Indian cities, each on a different date and time, with both options. Compare the Moon and the five bright planets when they are above the horizon. Expected: less than 1 degree apart.
+2. Open a small page for each option in Chrome, on its slow 3G setting, and time the first answer. Do it three times and take the middle value. Expected: under 5 seconds.
+
 [Link a source, describe the experiment and record its result. Mark untested assumptions.]
 
 [What would cause you to reconsider? Link the decision record.]
