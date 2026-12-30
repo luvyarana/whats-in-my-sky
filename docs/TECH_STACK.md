@@ -219,7 +219,11 @@ The test ran on one computer. A hosted database will be slower.
 
 **Cost:** we must plan each change to the tables. Details that differ between a planet and a satellite can go in one JSON column, so a new kind of object doesn't need new tables.
 
-[Next part of the database.]
+**Free hosting (N12):**
+- Neon gives PostgreSQL [1 GB for each project, and sleeps after 5 minutes without use](https://neon.com/faqs/free-plan-limits-and-quotas). Our test data took 17 MB.
+- MongoDB Atlas gives [0.5 GB, and pauses after 30 days without use](https://www.mongodb.com/docs/atlas/reference/free-shared-limitations/).
+
+Not tested yet: how long Neon takes to wake up. It must not slow the light search, which doesn't use the database.
 
 ### When to reconsider
 - Finding planets and the Moon: if the two options differ by more than 1 degree in any test, or if the sky view becomes a must-have and has to load first.
