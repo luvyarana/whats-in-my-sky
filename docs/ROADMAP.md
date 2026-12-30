@@ -29,6 +29,11 @@ Important, but the person has another way.
 | F06 Sky view | The answer gives the direction and height as text. |
 | F15 Share on WhatsApp | The person sends a screenshot. |
 
+### Could have
+Useful if time remains.
+
+- F07 and F08, "Moon tonight". They reuse the place and the sky calculation from the must-have features. Until then, people can check a calendar and a weather app.
+
 [Requirement IDs and demonstration that proves it works.]
 
 ## Later versions
