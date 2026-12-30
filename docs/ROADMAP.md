@@ -34,6 +34,15 @@ Useful if time remains.
 
 - F07 and F08, "Moon tonight". They reuse the place and the sky calculation from the must-have features. Until then, people can check a calendar and a weather app.
 
+### Won't have this release
+These are still planned. See "Later versions" for the order.
+
+- Stars tonight: F09, F10.
+- Sun in a flat: F11, F12, F20.
+- Space news and its review: F13, F14, F23, F24, F25, F28.
+- Accounts, history and feedback: F16, F17, F18, F19, F22, F26, F27.
+- Reminders: F21.
+
 [Requirement IDs and demonstration that proves it works.]
 
 ## Later versions
