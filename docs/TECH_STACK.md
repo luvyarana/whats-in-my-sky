@@ -191,6 +191,11 @@ All three are far below 2 seconds, so speed doesn't decide this. The test ran on
 | A reviewer (F23) | Which claims are waiting, oldest first, and how many people sent each one? | Claims, senders and verdicts |
 | A reviewer (F26) | Which lights got "no match found" or were marked wrong, and in which town? Never show who asked. | Answers and places, without the member |
 
+**One rule that must always hold:** two reviewers can never both save the same version of a verdict (F25). Without it, the second save would silently erase the first, and a wrong verdict could stay public.
+
+- In PostgreSQL, the claim and the version number together must be unique. The second save is refused, and that reviewer sees the first one's version.
+- In MongoDB, the versions sit inside the claim. The save goes through only if the version number hasn't changed.
+
 [Next part of the database.]
 
 ### When to reconsider
