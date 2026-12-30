@@ -293,6 +293,16 @@ We scored this choice because it was the closest one. Plain HTML and JavaScript 
 | React with Vite | No. The form itself takes 5.4 seconds to appear, so no answer can come within 5 seconds. | No |
 | Next.js | Yes, 2.1 seconds after the page has loaded. It takes 6.5 seconds if the person taps at once. | Yes, with that risk |
 
+**What matters, and how much:**
+
+| Measure | Weight | Why this weight |
+|---|---|---|
+| Fits later versions | 35% | Versions 2 to 5 add saved lists, a map of dark places, a drawing screen for flats and a review page. |
+| Works on a slow network | 25% | Our main users are in villages and small towns (N09). |
+| We know how to use it | 15% | There is little time before 22 January 2027. |
+| Easy to deploy and look after | 15% | One person looks after the app, on free hosting (N12). |
+| Shared answers | 10% | It matters for WhatsApp (F15), but both options can do it. |
+
 [Next part of the score.]
 
 ### When to reconsider
