@@ -31,6 +31,19 @@ A visitor wants to know what a strange light was → sets the place, time and di
 
 If the reply is lost, the person can simply ask again. Nothing was saved, so nothing is saved twice.
 
+### Version 2: save the answer
+This request goes all the way to the database and back (F18). `POST /api/answers`
+
+**On the way in:**
+
+| Stage | What happens | If it fails here |
+|---|---|---|
+| 1. Phone | The member taps "Save". The phone makes one request ID for this answer, and sends it with the report. | The answer stays on the screen. |
+| 2. Server: who is it? | It checks the login. | 401. "Log in to save this." Nothing is saved. |
+| 3. Server: is it complete? | It checks every field again. | 400, with the name of the wrong field. Nothing is saved. |
+| 4. Server: what was it? | It works out the match again from the report, so nobody can save a made-up answer. | If a data source is missing, it saves the answer from the rest and names the missing source. |
+| 5. Database | It saves the answer and its place together. | 503. Neither one is saved. |
+
 [Next part of the request path.]
 
 ## Data model
