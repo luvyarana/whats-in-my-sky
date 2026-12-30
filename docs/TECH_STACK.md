@@ -264,6 +264,20 @@ An AI model also never decides if space news is true. A reviewer does that, with
 
 **Test of the PostgreSQL search:** store 1,000 made-up fact checks in Hindi and English. Paste 20 forwards that repeat ten of them in other words, some with spelling mistakes. Expected: the right fact check is in the first three results at least 16 times. PostgreSQL compares [groups of three letters](https://www.postgresql.org/docs/18/pgtrgm.html), so a wrong letter does not spoil the match.
 
+**Result on 30 December 2026:**
+
+| Forwards | Fact checks in Hindi and English | Also stored in Hindi with English letters |
+|---|---|---|
+| English | 5 of 5 | 5 of 5 |
+| English with spelling mistakes | 5 of 5 | 5 of 5 |
+| Hindi | 5 of 5 | 5 of 5 |
+| Hindi in English letters | 3 of 5 | 5 of 5 |
+| **Total** | **18 of 20** | **20 of 20** |
+
+The middle search took 12 milliseconds. Five forwards that nobody had checked got a score of 0.19 or less, and every right match got 0.44 or more. So the app can say "not checked yet" instead of showing a wrong fact check.
+
+We wrote these forwards ourselves, so real ones will be harder.
+
 [Next part of the search test.]
 
 ### When to reconsider
