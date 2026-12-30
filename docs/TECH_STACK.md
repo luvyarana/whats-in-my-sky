@@ -133,6 +133,8 @@ Plain HTML and JavaScript is the best choice for version 1 alone. We don't choos
 - From the sky: where the planets, the Moon, bright stars and satellites were at that moment.
 - The age of the satellite data (N04).
 
+If more than one object fits, the one whose brightness fits the report best comes first. At the demo time Mars is also in the east, but it is dimmer and only 2 degrees up, so Jupiter must come first.
+
 The 30 degrees is our first guess. Check it by asking five friends to point out where Jupiter was.
 
 The form checks the details too, but anyone can send a request without the form. So the server refuses a report with no place or direction, with a time in the future, or with a time that has no time zone. It says which field is wrong.
