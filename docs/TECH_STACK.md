@@ -57,6 +57,7 @@ Version 1 is F01 to F05. Each part has a decision, an open question or a reason 
 | Identity and access | Wait until version 2 | No login. Every visitor can do the same things. Open question for F16: our own passwords, or a sign-in service? | A worried person should not have to register to get an answer. Later the server must check who is asking and whether the item is theirs (N06). |
 | Storage and services | Decision | No file uploads. Outside services: CelesTrak for satellites, and OpenStreetMap for place search. Planes come last. | Text and numbers are enough to describe a light. If a service fails, the app answers from the rest (N11). |
 | Communication and cache | Decision | The person asks once and gets one answer, with no live updates. The server keeps the satellite data for 2 hours, and keeps place search results. | CelesTrak updates [every 2 hours and asks for one download per update](https://celestrak.org/usage-policy.php). The place search requires saved results. |
+| Testing | Decision, tool still open | Test the mistakes that hurt people: a wrong planet (N03), a message that says a light is safe (N05), and a data source that fails (N11). Then test with five friends. | A wrong answer can feed a rumour, so these come before testing how the page looks. |
 | [Next area] | | | |
 
 ### When to reconsider
