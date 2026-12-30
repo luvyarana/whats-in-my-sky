@@ -335,7 +335,9 @@ So the choice does not survive if we stop after version 1. Then plain HTML and J
 
 **Where the winner changes:** Next.js wins as long as "Fits later versions" counts for at least 19%, with the other weights shrinking or growing together. We plan to build versions 2 to 5, so 35% is well above that.
 
-[Next part of the score.]
+**What we accept:** a bigger download, and a late answer for someone who taps at once. The five friends' test will show how often that happens.
+
+The weights and ratings are our own judgement. The score doesn't prove the choice. It shows what the choice depends on.
 
 ### When to reconsider
 - Finding planets and the Moon: if the two options differ by more than 1 degree in any test, or if the sky view becomes a must-have and has to load first.
