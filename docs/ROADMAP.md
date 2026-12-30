@@ -21,6 +21,14 @@ The journey fails without these.
 | F04 See the likely matches | The person's question stays unanswered. |
 | F05 "No match found" | The app would have to force a wrong answer, which could feed a rumour. |
 
+### Should have
+Important, but the person has another way.
+
+| Feature | Fallback for now |
+|---|---|
+| F06 Sky view | The answer gives the direction and height as text. |
+| F15 Share on WhatsApp | The person sends a screenshot. |
+
 [Requirement IDs and demonstration that proves it works.]
 
 ## Later versions
