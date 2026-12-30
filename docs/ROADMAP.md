@@ -43,6 +43,19 @@ These are still planned. See "Later versions" for the order.
 - Accounts, history and feedback: F16, F17, F18, F19, F22, F26, F27.
 - Reminders: F21.
 
+### One-minute demo script
+It uses only the must-have features. The light is Jupiter, and the date is fixed so the answer is the same every time.
+
+| Time | What I do | What the audience sees |
+|---|---|---|
+| 0:00 | Say: "Someone in Bengaluru saw a very bright light in the east and thinks it is a drone." | The start page |
+| 0:10 | Set the place to Bengaluru (F01). | The place name on the page |
+| 0:15 | Enter 30 December 2026, 10:30 PM, east, low in the sky, very bright, not moving (F03). | The filled form |
+| 0:30 | Ask for the answer (F04). | Jupiter as the first match, with the reason |
+| 0:40 | Switch to Hindi (F02). | The same answer in Hindi |
+| 0:45 | Change the report to a very bright light in the north that moves in circles (F05). | "No match found", and what the app can't check |
+| 0:55 | Say: "It tells you what it knows, and it never says a light is safe." | The same page |
+
 [Requirement IDs and demonstration that proves it works.]
 
 ## Later versions
