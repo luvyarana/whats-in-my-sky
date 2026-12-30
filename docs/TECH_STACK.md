@@ -227,6 +227,16 @@ The test ran on one computer. A hosted database will be slower.
 
 Not tested yet: how long Neon takes to wake up. It must not slow the light search, which doesn't use the database.
 
+### Extra tools
+Each extra tool is one more thing to set up, pay for and repair. So we add one only when we have seen the problem it solves, and a simpler way has failed.
+
+**What we know about our size:**
+- 100 people may check the same light within 10 minutes (N01). That is about one report every 6 seconds.
+- With 50 people asking at once, 95% of answers take 0.11 seconds or less on our own computer. The target is 2 seconds (N02).
+- The database queries for version 2 take less than 1 millisecond on our own computer.
+
+[Next tool in the list.]
+
 ### When to reconsider
 - Finding planets and the Moon: if the two options differ by more than 1 degree in any test, or if the sky view becomes a must-have and has to load first.
 - Frontend: if friends often tap before the page has loaded, or if the project stops at version 1. Then use plain HTML and JavaScript.
