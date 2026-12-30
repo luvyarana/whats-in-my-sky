@@ -10,6 +10,17 @@
 
 This journey comes first because strange lights caused the most harm in the [problem statement](REQUIREMENTS.md#problem).
 
+### Must have
+The journey fails without these.
+
+| Feature | What breaks without it |
+|---|---|
+| F01 Set a place | The app can't work out what was above the person. |
+| F02 Hindi or English | People who don't read English can't use the answer, and the main users are in villages and small towns. |
+| F03 Describe the light | There is nothing to compare with the sky. |
+| F04 See the likely matches | The person's question stays unanswered. |
+| F05 "No match found" | The app would have to force a wrong answer, which could feed a rumour. |
+
 [Requirement IDs and demonstration that proves it works.]
 
 ## Later versions
