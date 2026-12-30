@@ -59,6 +59,16 @@ To the member, both look the same: they tapped "Save" and nothing happened. The 
 - The database allows each ID only once for each member.
 - If the server already has that ID, it returns the saved answer and doesn't save another one.
 
+| What the phone gets | What it means | What the member sees | What they do |
+|---|---|---|---|
+| 201 | Saved now | "Saved" | Nothing |
+| 200 | It was already saved | "Saved" | Nothing |
+| 400 or 401 | Not saved | The wrong field, or "Log in to save this" | Fix it, then save again |
+| 503 | The save failed, or the server couldn't confirm it | "We couldn't save it. Try again, it won't be saved twice." | Tap "Try again" |
+| No reply in 10 seconds | We don't know | "We can't tell if it was saved. Try again, it won't be saved twice." | Tap "Try again" |
+
+The 10 seconds is our first guess. It is twice the 5 seconds allowed for a slow network (N09).
+
 [Next part of the request path.]
 
 ## Data model
