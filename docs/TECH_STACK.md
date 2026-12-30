@@ -126,6 +126,15 @@ Plain HTML and JavaScript is the best choice for version 1 alone. We don't choos
 ### The backend
 **What the server does in version 1:** for each report it checks the details, works out what was in the sky, and answers. Sometimes it must first wait for satellite data or a place search. There is no live communication and no machine learning.
 
+**One server rule:** the server names an object only if it was above the horizon, and within 30 degrees of the reported direction, at that moment. If nothing fits, it answers "no match found" (F05, N05).
+
+**The data it checks:**
+- From the person: the place, the time with its time zone, and the direction.
+- From the sky: where the planets, the Moon, bright stars and satellites were at that moment.
+- The age of the satellite data (N04).
+
+The 30 degrees is our first guess. Check it by asking five friends to point out where Jupiter was.
+
 [Next part of the backend.]
 
 ### When to reconsider
