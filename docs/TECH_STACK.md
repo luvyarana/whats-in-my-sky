@@ -260,7 +260,11 @@ Each extra tool is one more thing to set up, pay for and repair. So we add one o
 | AI model | People could describe a light in their own words. | A form with choices for direction, height, brightness, colour and movement (F03) | At least two of our five friends can't describe Jupiter with the form. Then test the AI on 20 descriptions, and check that it never says a light is safe (N05). |
 | Vector database | Finding forwards that mean the same thing but use different words (F13) | The same PostgreSQL search | The search misses more than 4 of the 20 real forwards, and the missed ones share few words with our fact check. |
 
-[Next tool in the list.]
+An AI model also never decides if space news is true. A reviewer does that, with a source (F24).
+
+**Test of the PostgreSQL search:** store 1,000 made-up fact checks in Hindi and English. Paste 20 forwards that repeat ten of them in other words, some with spelling mistakes. Expected: the right fact check is in the first three results at least 16 times. PostgreSQL compares [groups of three letters](https://www.postgresql.org/docs/18/pgtrgm.html), so a wrong letter does not spoil the match.
+
+[Next part of the search test.]
 
 ### When to reconsider
 - Finding planets and the Moon: if the two options differ by more than 1 degree in any test, or if the sky view becomes a must-have and has to load first.
