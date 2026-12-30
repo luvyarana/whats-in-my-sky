@@ -66,6 +66,14 @@ Version 1 is F01 to F05. Each part has a decision, an open question or a reason 
 - Hosting and cache do depend on each other, because the host decides where saved data can be kept.
 - The database and login depend on version 2. Adding them should not change the page for F01 to F05.
 
+### The frontend
+**How people will use it:**
+- Most people open one form, get one answer and share it. They come from a WhatsApp link, so a mobile browser is enough. A native app would help mainly with reminders (F21), and those come after the camp.
+- Shared answers and fact checks are public. Search engines matter a little for fact checks, but the WhatsApp preview matters more.
+- Saved places, history and the review page are private, and their lists change often. They start in version 2.
+
+[Next part of the frontend.]
+
 ### When to reconsider
 - Finding planets and the Moon: if the two options differ by more than 1 degree in any test, or if the sky view becomes a must-have and has to load first.
 
