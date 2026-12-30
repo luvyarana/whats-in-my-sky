@@ -13,6 +13,15 @@
 
 **Do we have this problem?** Yes. Jupiter and Venus were reported as spy drones ([problem](REQUIREMENTS.md#problem)), and the [demo](ROADMAP.md#one-minute-demo-script) uses Jupiter.
 
+**Options:**
+
+| Option | What we gain | What we give up |
+|---|---|---|
+| [Stellarium Web Engine](https://github.com/Stellarium/stellarium-web-engine) | One tool for positions, stars and the sky view (F06) | It is a large download, and compiled code is harder to debug. |
+| [astronomy-engine](https://github.com/cosinekitty/astronomy) | A small file in plain JavaScript, under the MIT licence | It draws nothing and has no star list, so bright stars need a list of their own. |
+
+A simpler option is a link to Stellarium's website. It costs nothing, but the person must already know which object to look for, so it doesn't answer F04.
+
 [Link a source, describe the experiment and record its result. Mark untested assumptions.]
 
 [What would cause you to reconsider? Link the decision record.]
