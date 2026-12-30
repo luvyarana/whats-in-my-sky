@@ -61,6 +61,11 @@ Version 1 is F01 to F05. Each part has a decision, an open question or a reason 
 | Deployment | Open question | Free hosting (N12) that doesn't sleep. First candidate: Vercel's free plan. Put the first page there and time it on slow 3G. | Render's free plan [sleeps after 15 minutes and takes about a minute to wake](https://render.com/articles/do-render-apps-sleep-or-have-cold-starts), which breaks N09. Vercel's free plan runs [scheduled jobs only once a day](https://vercel.com/docs/cron-jobs/usage-and-pricing), so satellite data must be refreshed when someone asks. |
 | Monitoring | Decision | Log each error, each data source that fails, and how many answers are "no match found". Never log the place or the description. Check the log once a day while friends test. | The count checks an assumption in the [problem](REQUIREMENTS.md#problem), and a log without places protects people's privacy. |
 
+**Which choices depend on each other:**
+- The page and the server depend only on the request and the answer they agree on. The page sends place, time, direction and the other details. The server returns up to three matches with reasons, or "no match found". Either side can be replaced if this stays the same. If the match is worked out on the phone, the server sends the satellite data instead of the matches.
+- Hosting and cache do depend on each other, because the host decides where saved data can be kept.
+- The database and login depend on version 2. Adding them should not change the page for F01 to F05.
+
 ### When to reconsider
 - Finding planets and the Moon: if the two options differ by more than 1 degree in any test, or if the sky view becomes a must-have and has to load first.
 
