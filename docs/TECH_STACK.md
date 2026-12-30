@@ -53,6 +53,7 @@ Version 1 is F01 to F05. Each part has a decision, an open question or a reason 
 |---|---|---|---|
 | Interface | Decision | One web page with a form, made for phones first. The Hindi and English text is part of the app. | People get the link on WhatsApp, so there should be nothing to install. |
 | Backend | Decision, with an open question | One small server application. It gets the satellite data and searches for places. Open question: should the match be worked out on the phone or on the server? Time both on slow 3G. | The place search allows [one request a second for the whole app](https://operations.osmfoundation.org/policies/nominatim/), so every phone can't call it directly. |
+| Database access | Wait until version 2 | No database. Then try "show my saved places" with direct SQL and with an object-relational mapper (ORM), and keep the one that is easier to read and test. | F01 to F05 save nothing about a person. Saved places start with F17. |
 | [Next area] | | | |
 
 ### When to reconsider
