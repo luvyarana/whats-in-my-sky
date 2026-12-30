@@ -82,6 +82,8 @@ Version 1 is F01 to F05. Each part has a decision, an open question or a reason 
 
 **What a shared link needs:** WhatsApp fetches the page with [a plain request and reads the title, description and image from its head](https://developers.facebook.com/documentation/business-messaging/whatsapp/link-previews/). So the server must send them ready. Next.js can [create them for each answer](https://nextjs.org/docs/app/api-reference/functions/generate-metadata).
 
+**Planned test:** Build the same small form in all three ways, in Hindi and English, with the match worked out on the server. Open each one on Chrome's slow 3G setting, three times, and take the middle value. Expected: an answer within 5 seconds (N09).
+
 [Next part of the frontend.]
 
 ### When to reconsider
