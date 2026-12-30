@@ -183,6 +183,14 @@ All three are far below 2 seconds, so speed doesn't decide this. The test ran on
 - These must be unique: a member's email, one mark per member for each answer (F22), and each version number of a verdict.
 - The details of an answer will change most often, because each kind of object has different facts.
 
+**Three real queries:**
+
+| Who asks | Question | What it needs |
+|---|---|---|
+| A member (F18) | What are my last 20 answers, and for which place? | Answers and places |
+| A reviewer (F23) | Which claims are waiting, oldest first, and how many people sent each one? | Claims, senders and verdicts |
+| A reviewer (F26) | Which lights got "no match found" or were marked wrong, and in which town? Never show who asked. | Answers and places, without the member |
+
 [Next part of the database.]
 
 ### When to reconsider
