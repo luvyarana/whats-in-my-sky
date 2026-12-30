@@ -100,6 +100,22 @@ Version 1 is F01 to F05. Each part has a decision, an open question or a reason 
 
 Plain HTML and JavaScript is the best choice for version 1 alone. We don't choose it because version 2 adds saved lists and version 4 adds a drawing screen, and we would have to rebuild the form.
 
+**One screen in four states:** "What is that light?"
+
+```text
+ EMPTY                   LOADING                 SUCCESS                 FAILURE
++---------------------+ +---------------------+ +---------------------+ +---------------------+
+| What is that light? | | What is that light? | | Most likely:        | | No answer yet       |
+|                     | |                     | | JUPITER             | | The network dropped.|
+| Place   [ choose  ] | | Place   Bengaluru   | | East, 15 degrees up | | Your details are    |
+| Time    [ now     ] | | Time    10:30 PM    | |                     | | still here.         |
+| Side    [ choose  ] | | Side    East        | | Why: very bright,   | |                     |
+| Bright? [ skip    ] | |                     | | not moving, same    | | Place   Bengaluru   |
+|                     | | Checking the sky... | | side of the sky     | | Time    10:30 PM    |
+| [ Find it ]         | | [ Find it ] (off)   | | [ Ask about another]| | [ Try again ]       |
++---------------------+ +---------------------+ +---------------------+ +---------------------+
+```
+
 [Next part of the frontend.]
 
 ### When to reconsider
