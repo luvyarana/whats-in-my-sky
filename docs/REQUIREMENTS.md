@@ -167,5 +167,5 @@ The numbers are targets for the first version, not measurements.
 - Access: Visitors can read answers, shared cards and published verdicts. Members can read and change only their own places, flats, answers and marks. Reviewers can read waiting claims and failed matches and publish verdicts, but they can't see saved places. Test each rule by calling the API as a visitor, two different members and a reviewer.
 
 ## Scope
-- Required for v1: [items]
+- Required for v1: F01 to F05. F06 and F15 are included if the required ones work. The [roadmap](ROADMAP.md) gives the reasons and the demo script.
 - Deferred: [items and reasons]
