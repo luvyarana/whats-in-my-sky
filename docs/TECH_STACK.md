@@ -253,6 +253,12 @@ Each extra tool is one more thing to set up, pay for and repair. So we add one o
 | Redux | The place and the language are used on many screens. | React's own state. The language can also be part of the page address. | Three or more screens change the same data, and we find a bug where they disagree. |
 | GraphQL | A phone app and the website may need different parts of an answer. | A few fixed requests: find a place, and get the matches. | One screen needs more than three requests, or a second app starts using our server. |
 
+**AI:**
+
+| Tool | Strongest reason for us | What we do instead | What would make us add it |
+|---|---|---|---|
+| AI model | People could describe a light in their own words. | A form with choices for direction, height, brightness, colour and movement (F03) | At least two of our five friends can't describe Jupiter with the form. Then test the AI on 20 descriptions, and check that it never says a light is safe (N05). |
+
 [Next tool in the list.]
 
 ### When to reconsider
