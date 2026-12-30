@@ -59,7 +59,7 @@ Version 1 is F01 to F05. Each part has a decision, an open question or a reason 
 | Communication and cache | Decision | The person asks once and gets one answer, with no live updates. The server keeps the satellite data for 2 hours, and keeps place search results. | CelesTrak updates [every 2 hours and asks for one download per update](https://celestrak.org/usage-policy.php). The place search requires saved results. |
 | Testing | Decision, tool still open | Test the mistakes that hurt people: a wrong planet (N03), a message that says a light is safe (N05), and a data source that fails (N11). Then test with five friends. | A wrong answer can feed a rumour, so these come before testing how the page looks. |
 | Deployment | Open question | Free hosting (N12) that doesn't sleep. First candidate: Vercel's free plan. Put the first page there and time it on slow 3G. | Render's free plan [sleeps after 15 minutes and takes about a minute to wake](https://render.com/articles/do-render-apps-sleep-or-have-cold-starts), which breaks N09. Vercel's free plan runs [scheduled jobs only once a day](https://vercel.com/docs/cron-jobs/usage-and-pricing), so satellite data must be refreshed when someone asks. |
-| [Next area] | | | |
+| Monitoring | Decision | Log each error, each data source that fails, and how many answers are "no match found". Never log the place or the description. Check the log once a day while friends test. | The count checks an assumption in the [problem](REQUIREMENTS.md#problem), and a log without places protects people's privacy. |
 
 ### When to reconsider
 - Finding planets and the Moon: if the two options differ by more than 1 degree in any test, or if the sky view becomes a must-have and has to load first.
