@@ -229,5 +229,6 @@ Not tested yet: how long Neon takes to wake up. It must not slow the light searc
 - Finding planets and the Moon: if the two options differ by more than 1 degree in any test, or if the sky view becomes a must-have and has to load first.
 - Frontend: if friends often tap before the page has loaded, or if the project stops at version 1. Then use plain HTML and JavaScript.
 - Backend: move to Express if a task takes too long for the host. Look at Django again before version 5, if building the review page ourselves would take more than a few days.
+- Database: look at MongoDB again if most saved data turns out to be separate documents that never point to each other.
 
 [Reasons to reconsider the other choices. Link the decision record.]
