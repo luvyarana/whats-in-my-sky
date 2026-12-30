@@ -116,7 +116,12 @@ Plain HTML and JavaScript is the best choice for version 1 alone. We don't choos
 +---------------------+ +---------------------+ +---------------------+ +---------------------+
 ```
 
-[Next part of the frontend.]
+| State | What the app must do |
+|---|---|
+| Empty | Say which fields are needed: place, time and direction. If one is missing, show the error beside it and search nothing (F03). |
+| Loading | Keep what the person typed, and ignore a second tap. |
+| Success | Show up to three matches with reasons (F04) and the age of the data (N04). "No match found" is also an answer, not a failure (F05). |
+| Failure | Keep every field and offer "Try again". Asking twice does no harm, because version 1 saves nothing. If only one data source fails, answer from the rest and name what is missing (N11). |
 
 ### When to reconsider
 - Finding planets and the Moon: if the two options differ by more than 1 degree in any test, or if the sky view becomes a must-have and has to load first.
