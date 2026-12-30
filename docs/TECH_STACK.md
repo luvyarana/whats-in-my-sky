@@ -56,6 +56,7 @@ Version 1 is F01 to F05. Each part has a decision, an open question or a reason 
 | Database access | Wait until version 2 | No database. Then try "show my saved places" with direct SQL and with an object-relational mapper (ORM), and keep the one that is easier to read and test. | F01 to F05 save nothing about a person. Saved places start with F17. |
 | Identity and access | Wait until version 2 | No login. Every visitor can do the same things. Open question for F16: our own passwords, or a sign-in service? | A worried person should not have to register to get an answer. Later the server must check who is asking and whether the item is theirs (N06). |
 | Storage and services | Decision | No file uploads. Outside services: CelesTrak for satellites, and OpenStreetMap for place search. Planes come last. | Text and numbers are enough to describe a light. If a service fails, the app answers from the rest (N11). |
+| Communication and cache | Decision | The person asks once and gets one answer, with no live updates. The server keeps the satellite data for 2 hours, and keeps place search results. | CelesTrak updates [every 2 hours and asks for one download per update](https://celestrak.org/usage-policy.php). The place search requires saved results. |
 | [Next area] | | | |
 
 ### When to reconsider
