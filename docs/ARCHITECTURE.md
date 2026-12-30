@@ -13,6 +13,16 @@ A visitor wants to know what a strange light was → sets the place, time and di
 | Database, from version 2 | Keeps places and answers. It refuses broken links and second copies. |
 | Outside services | CelesTrak gives satellite data. OpenStreetMap finds places. |
 
+**What moves between them:**
+
+| From | To | What is sent |
+|---|---|---|
+| Phone | Server | Place, time, direction and the other details. From version 2, also the login and a request ID. |
+| Server | Phone | Up to three matches with reasons, the age of the data, and any source that is missing |
+| Server | Database | The member, the place, the report and its matches |
+| Server | OpenStreetMap | Only the words typed in the place search |
+| Server | CelesTrak | Nothing about the person. It only asks for the newest satellite list. |
+
 [Next part of the request path.]
 
 ## Data model
