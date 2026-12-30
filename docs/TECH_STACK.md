@@ -303,6 +303,16 @@ We scored this choice because it was the closest one. Plain HTML and JavaScript 
 | Easy to deploy and look after | 15% | One person looks after the app, on free hosting (N12). |
 | Shared answers | 10% | It matters for WhatsApp (F15), but both options can do it. |
 
+**Ratings, from 1 (poor) to 5 (strong):**
+
+| Measure | HTML and JavaScript | Next.js | Evidence |
+|---|---|---|---|
+| Fits later versions | 2 | 5 | With plain JavaScript we update every part of a changing list ourselves. |
+| Works on a slow network | 5 | 3 | Answer after tapping at once: 4.2 and 6.5 seconds. Download: 2 KB and 143 KB. |
+| We know how to use it | 4 | 2 | An earlier project used React, but the server part of Next.js is new to us. |
+| Easy to deploy and look after | 3 | 4 | Next.js is one app. Plain HTML still needs a separate server for the match. |
+| Shared answers | 3 | 5 | Both show in about 2 seconds. Next.js has a built-in way to make the WhatsApp preview. |
+
 [Next part of the score.]
 
 ### When to reconsider
