@@ -4,7 +4,7 @@
 |---|---|---|---|---|
 | Frontend | F01 to F05, F15, N09: a phone form, public answers with a WhatsApp preview, private lists later | HTML and JavaScript vs React with Vite vs Next.js | Next.js | A 143 KB download, and an answer is late if the person taps before the page has loaded |
 | Backend | F03 to F05, N02, N05: name only what was in that part of the sky, even if someone skips the form | Next.js server code vs Node.js with Express vs Django | Next.js server code | Login, roles and the review page are left to us in later versions |
-| Database | [data relationship] | [A vs B] | [choice] | [cost] |
+| Database | F18, F19, F23, F25: members, places, answers, claims and verdict versions that point to each other | PostgreSQL vs MongoDB | PostgreSQL, from version 2 | We must plan each change to the tables |
 | Additional tools: planets and the Moon | F04, N03, N09: positions within 1 degree, first answer within 5 seconds on 3G | astronomy-engine vs Stellarium Web Engine | astronomy-engine to find the match. Stellarium Web Engine stays the plan for the sky view (F06), loaded only when asked. | Two tools instead of one, and a separate list of bright stars |
 | Additional tools | [specific need] | [include doing without] | [choice or defer] | [cost] |
 
