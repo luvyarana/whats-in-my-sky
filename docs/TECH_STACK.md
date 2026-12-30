@@ -251,6 +251,7 @@ Each extra tool is one more thing to set up, pay for and repair. So we add one o
 | Docker | From version 2, everyone would get the same PostgreSQL. | Write the versions and the setup commands in the README. | The setup fails on two computers because their versions are different, or our host asks for it. |
 | Microservices | The sunlight sum (F12) may be slow, and could run on its own. | One app, with the matching rule in its own file. | One feature makes strange-light answers slower than 2 seconds (N02), even after we improve it. |
 | Redux | The place and the language are used on many screens. | React's own state. The language can also be part of the page address. | Three or more screens change the same data, and we find a bug where they disagree. |
+| GraphQL | A phone app and the website may need different parts of an answer. | A few fixed requests: find a place, and get the matches. | One screen needs more than three requests, or a second app starts using our server. |
 
 [Next tool in the list.]
 
