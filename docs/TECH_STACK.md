@@ -2,7 +2,7 @@
 
 | Layer | Requirement | Options | Choice | Trade-off |
 |---|---|---|---|---|
-| Frontend | [interaction] | [A vs B] | [choice] | [cost] |
+| Frontend | F01 to F05, F15, N09: a phone form, public answers with a WhatsApp preview, private lists later | HTML and JavaScript vs React with Vite vs Next.js | Next.js | A 143 KB download, and an answer is late if the person taps before the page has loaded |
 | Backend | [rule] | [A vs B] | [choice] | [cost] |
 | Database | [data relationship] | [A vs B] | [choice] | [cost] |
 | Additional tools: planets and the Moon | F04, N03, N09: positions within 1 degree, first answer within 5 seconds on 3G | astronomy-engine vs Stellarium Web Engine | astronomy-engine to find the match. Stellarium Web Engine stays the plan for the sky view (F06), loaded only when asked. | Two tools instead of one, and a separate list of bright stars |
