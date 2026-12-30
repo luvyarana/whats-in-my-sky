@@ -202,6 +202,19 @@ All three are far below 2 seconds, so speed doesn't decide this. The test ran on
 3. Save an answer for a place that doesn't exist. Expected: refused.
 4. Delete a member. Expected: none of their places or answers stay behind (F19, N06).
 
+**Result on 30 December 2026** (PostgreSQL 16, MongoDB 9):
+
+| Check | PostgreSQL | MongoDB |
+|---|---|---|
+| Three queries, middle time | 0.2, 0.6 and 0.2 milliseconds | 1.0, 0.6 and 1.3 milliseconds |
+| Two reviewers at the same moment, 100 times | 100 saved, 100 refused | 100 saved, 100 refused |
+| Answer for a place that doesn't exist | Refused | Saved |
+| Left behind after deleting one member | Nothing | 5 places and 100 answers |
+
+Both are fast enough, and both keep the rule. The difference is in the last two rows. PostgreSQL's [foreign keys](https://www.postgresql.org/docs/current/ddl-constraints.html) stop broken links and delete a member's data with the member. In MongoDB our own code must do that every time.
+
+The test ran on one computer. A hosted database will be slower.
+
 [Next part of the database.]
 
 ### When to reconsider
