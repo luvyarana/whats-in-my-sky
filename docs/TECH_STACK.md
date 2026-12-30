@@ -244,6 +244,12 @@ Each extra tool is one more thing to set up, pay for and repair. So we add one o
 | Kafka | Several services could each read every report. | We have one app. From version 2, a table keeps the answers that reviewers need (F26). | At least three separate services need the same reports, and one of them must read old reports again. |
 | Elasticsearch | Finding a fact check when someone pastes a forward in different words (F13) | Search inside PostgreSQL. The test is below. | With the 20 real forwards from the [roadmap](ROADMAP.md#later-versions), the search misses more than 4. |
 
+**Building and running the app:**
+
+| Tool | Strongest reason for us | What we do instead | What would make us add it |
+|---|---|---|---|
+| Docker | From version 2, everyone would get the same PostgreSQL. | Write the versions and the setup commands in the README. | The setup fails on two computers because their versions are different, or our host asks for it. |
+
 [Next tool in the list.]
 
 ### When to reconsider
