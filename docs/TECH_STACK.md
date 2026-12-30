@@ -46,4 +46,7 @@ Both are accurate enough. Only astronomy-engine meets the 3G target, and it has 
 - Bright stars and satellites can be matched as well as planets. This test left them out.
 - Stellarium's web engine gives the same positions as the Stellarium desktop app.
 
-[What would cause you to reconsider? Link the decision record.]
+### When to reconsider
+- Finding planets and the Moon: if the two options differ by more than 1 degree in any test, or if the sky view becomes a must-have and has to load first.
+
+[Reasons to reconsider the other choices. Link the decision record.]
