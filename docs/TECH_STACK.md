@@ -282,6 +282,19 @@ We wrote these forwards ourselves, so real ones will be harder.
 
 **Not checked yet:** if the full satellite list fits in the 2 MB limit. Vercel may also remove saved data early, so the log must count the downloads.
 
+### Scoring the frontend choice
+We scored this choice because it was the closest one. Plain HTML and JavaScript was faster in our test, but we chose Next.js.
+
+**First, remove any option that fails a must-have rule.** A high score can't make up for that.
+
+| Option | First answer within 5 seconds on slow 3G (N09) | Stays in? |
+|---|---|---|
+| HTML and JavaScript | Yes, 4.2 seconds even if the person taps at once | Yes |
+| React with Vite | No. The form itself takes 5.4 seconds to appear, so no answer can come within 5 seconds. | No |
+| Next.js | Yes, 2.1 seconds after the page has loaded. It takes 6.5 seconds if the person taps at once. | Yes, with that risk |
+
+[Next part of the score.]
+
 ### When to reconsider
 - Finding planets and the Moon: if the two options differ by more than 1 degree in any test, or if the sky view becomes a must-have and has to load first.
 - Frontend: if friends often tap before the page has loaded, or if the project stops at version 1. Then use plain HTML and JavaScript.
