@@ -144,6 +144,11 @@ The form checks the details too, but anyone can send a request without the form.
    - How to debug it: send the demo report on our own computer and print the time the server used. 10:30 PM in India must become 5:00 PM UTC. Then check the same place and time in Stellarium.
    - How to prevent it: refuse a time without a time zone, and run the tests with the server set to UTC.
 
+2. **The satellite data is missing or old.**
+   - What we would see: "no match found" for a light that was a satellite, because satellites were never checked.
+   - How to debug it: look in the log for the failed source and the time of the last download. Then open the CelesTrak link once by hand. An error 403 usually means [we asked too often](https://celestrak.org/usage-policy.php).
+   - How to prevent it: name the missing source in the answer (N11), and stop using data older than 24 hours (N04).
+
 [Next part of the backend.]
 
 ### When to reconsider
