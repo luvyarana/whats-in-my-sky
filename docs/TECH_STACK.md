@@ -123,6 +123,11 @@ Plain HTML and JavaScript is the best choice for version 1 alone. We don't choos
 | Success | Show up to three matches with reasons (F04) and the age of the data (N04). "No match found" is also an answer, not a failure (F05). |
 | Failure | Keep every field and offer "Try again". Asking twice does no harm, because version 1 saves nothing. If only one data source fails, answer from the rest and name what is missing (N11). |
 
+### The backend
+**What the server does in version 1:** for each report it checks the details, works out what was in the sky, and answers. Sometimes it must first wait for satellite data or a place search. There is no live communication and no machine learning.
+
+[Next part of the backend.]
+
 ### When to reconsider
 - Finding planets and the Moon: if the two options differ by more than 1 degree in any test, or if the sky view becomes a must-have and has to load first.
 - Frontend: if friends often tap before the page has loaded, or if the project stops at version 1. Then use plain HTML and JavaScript.
