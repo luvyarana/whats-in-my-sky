@@ -6,7 +6,7 @@
 | Backend | F03 to F05, N02, N05: name only what was in that part of the sky, even if someone skips the form | Next.js server code vs Node.js with Express vs Django | Next.js server code | Login, roles and the review page are left to us in later versions |
 | Database | F18, F19, F23, F25: members, places, answers, claims and verdict versions that point to each other | PostgreSQL vs MongoDB | PostgreSQL, from version 2 | We must plan each change to the tables |
 | Additional tools: planets and the Moon | F04, N03, N09: positions within 1 degree, first answer within 5 seconds on 3G | astronomy-engine vs Stellarium Web Engine | astronomy-engine to find the match. Stellarium Web Engine stays the plan for the sky view (F06), loaded only when asked. | Two tools instead of one, and a separate list of bright stars |
-| Additional tools | [specific need] | [include doing without] | [choice or defer] | [cost] |
+| Additional tools: Redis, WebSockets, Kafka, Elasticsearch, Docker, microservices, Redux, GraphQL, AI model, vector database | N01, N02, F13: 100 reports in 10 minutes, answers in 2 seconds, and finding a fact check later | Add each one vs do without | None for version 1 | We depend on the host's cache, and must watch the log for the signs listed below |
 
 ## Evidence
 ### Finding planets and the Moon
