@@ -333,6 +333,8 @@ Next.js wins. If any one rating is wrong by one point, it still wins.
 
 So the choice does not survive if we stop after version 1. Then plain HTML and JavaScript is better.
 
+**Where the winner changes:** Next.js wins as long as "Fits later versions" counts for at least 19%, with the other weights shrinking or growing together. We plan to build versions 2 to 5, so 35% is well above that.
+
 [Next part of the score.]
 
 ### When to reconsider
