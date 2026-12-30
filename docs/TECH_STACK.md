@@ -319,6 +319,20 @@ We scored this choice because it was the closest one. Plain HTML and JavaScript 
 
 Next.js wins. If any one rating is wrong by one point, it still wins.
 
+**What if our least certain weight is wrong?** That is "Fits later versions", because the project could stop after version 1. Keep the same ratings, and change the weights:
+
+| Measure | Our weights | If we stop after version 1 |
+|---|---|---|
+| Fits later versions | 35% | 10% |
+| Works on a slow network | 25% | 40% |
+| We know how to use it | 15% | 20% |
+| Easy to deploy and look after | 15% | 20% |
+| Shared answers | 10% | 10% |
+| **HTML and JavaScript** | **3.3** | **3.9** |
+| **Next.js** | **3.9** | **3.4** |
+
+So the choice does not survive if we stop after version 1. Then plain HTML and JavaScript is better.
+
 [Next part of the score.]
 
 ### When to reconsider
