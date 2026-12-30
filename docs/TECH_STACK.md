@@ -80,6 +80,8 @@ Version 1 is F01 to F05. Each part has a decision, an open question or a reason 
 | React with Vite | React for changing lists and forms | The browser gets an empty page first, so nothing shows until the JavaScript arrives. Shared links need extra work on the server. |
 | Next.js | React, and the server sends a ready page. Public and private pages live in one app. | The largest download, and we must decide what runs on the server. |
 
+**What a shared link needs:** WhatsApp fetches the page with [a plain request and reads the title, description and image from its head](https://developers.facebook.com/documentation/business-messaging/whatsapp/link-previews/). So the server must send them ready. Next.js can [create them for each answer](https://nextjs.org/docs/app/api-reference/functions/generate-metadata).
+
 [Next part of the frontend.]
 
 ### When to reconsider
