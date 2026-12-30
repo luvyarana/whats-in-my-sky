@@ -235,6 +235,12 @@ Each extra tool is one more thing to set up, pay for and repair. So we add one o
 - With 50 people asking at once, 95% of answers take 0.11 seconds or less on our own computer. The target is 2 seconds (N02).
 - The database queries for version 2 take less than 1 millisecond on our own computer.
 
+**Speed and communication:**
+
+| Tool | Strongest reason for us | What we do instead | What would make us add it |
+|---|---|---|---|
+| Redis | All copies of our server could share the satellite data, and one count of place searches. | Use the host's own cache. On Vercel it is [shared between requests, free up to a limit, and holds up to 2 MB for each item](https://vercel.com/docs/runtime-cache). | The log shows more than one satellite download in 2 hours, or OpenStreetMap refuses a search because we asked too often. |
+
 [Next tool in the list.]
 
 ### When to reconsider
