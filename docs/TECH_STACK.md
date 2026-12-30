@@ -313,6 +313,12 @@ We scored this choice because it was the closest one. Plain HTML and JavaScript 
 | Easy to deploy and look after | 3 | 4 | Next.js is one app. Plain HTML still needs a separate server for the match. |
 | Shared answers | 3 | 5 | Both show in about 2 seconds. Next.js has a built-in way to make the WhatsApp preview. |
 
+**Score:** multiply each rating by its weight, then add.
+- HTML and JavaScript: 0.70 + 1.25 + 0.60 + 0.45 + 0.30 = **3.3**
+- Next.js: 1.75 + 0.75 + 0.30 + 0.60 + 0.50 = **3.9**
+
+Next.js wins. If any one rating is wrong by one point, it still wins.
+
 [Next part of the score.]
 
 ### When to reconsider
