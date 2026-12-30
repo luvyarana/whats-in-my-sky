@@ -168,7 +168,9 @@ The form checks the details too, but anyone can send a request without the form.
 
 All three are far below 2 seconds, so speed doesn't decide this. The test ran on one computer, with copies of one satellite's data and no downloads. A real host will be slower.
 
-[Next part of the backend.]
+**Choice:** Next.js server code for version 1. It is one app to write, host and debug, and version 1 needs no login or review page. The rule goes in its own file that doesn't use anything from Next.js, so it can move to Express later without being rewritten.
+
+**Cost:** on some hosts, one request [can't share memory with the next](https://nextjs.org/docs/app/guides/backend-for-frontend), so the saved satellite data needs a proper place to live. That depends on the host we pick.
 
 ### When to reconsider
 - Finding planets and the Moon: if the two options differ by more than 1 degree in any test, or if the sky view becomes a must-have and has to load first.
