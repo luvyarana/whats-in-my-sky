@@ -169,6 +169,13 @@ The numbers are targets for the first version, not measurements.
 ## Acceptance tests
 Asha is a made-up person in a hostel in Bengaluru. These tests follow one light that Asha saw on 30 December 2026 at 10:30 PM. Each one passes only if everything in its row is true.
 
+### Normal journey
+| Step | What Asha does | What Asha sees | What is stored |
+|---|---|---|---|
+| 1 | Opens the link and chooses Bengaluru (F01) | The place name on the page | Nothing |
+| 2 | Enters the time, east, very bright and not moving (F03) | The filled form | Nothing |
+| 3 | Taps "Find it" (F04) | "Checking the sky", then Jupiter as the first match, with the reason and the age of the data | Nothing |
+
 [Next acceptance test.]
 
 ## Scope
