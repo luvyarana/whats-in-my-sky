@@ -10,7 +10,7 @@ This web app should give people a clear answer for their own place and time, in 
 - Where can I see stars?
 - How much sun will this flat get?
 
-**Still to verify:** whether a worried person will open this app, or a link to it, before they believe the rumour. The first check is to watch five friends use it.
+**Still to verify:** whether a worried person will open this app before they believe the rumour. The other [assumptions](docs/REQUIREMENTS.md#problem) and their checks are listed with the problem.
 
 ## Start here
 
