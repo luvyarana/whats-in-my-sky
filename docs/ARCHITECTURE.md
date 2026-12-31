@@ -96,6 +96,7 @@ A primary key names one record. A foreign key links it to a record in another ta
 | Match | Answer and rank together | Answer | Required: object name and reason. The rank is 1, 2 or 3. |
 | Flat | id | Place | Required: floor, window side and building outline. Optional: height of the building, marked as an estimate if we guessed it. |
 | Claim | id | None | Required: text, which is unique, and status (waiting, checked, withdrawn or hidden). |
+| Claim report | id | Claim and member | Required: claim and time. Optional: member, because visitors can send claims too. |
 
 [Next part of the data model.]
 
