@@ -90,6 +90,8 @@ A primary key names one record. A foreign key links it to a record in another ta
 
 | Entity | Primary key | Foreign keys | Constraints |
 |---|---|---|---|
-| [name] | [key] | [references] | [required or unique fields] |
+| Member | id | None | Required: role (member or reviewer). The email is required and unique while the account is open. |
+
+[Next part of the data model.]
 
 [Describe one-to-many relationships and simultaneous updates.]
