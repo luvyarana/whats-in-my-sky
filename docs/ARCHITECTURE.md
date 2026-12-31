@@ -91,6 +91,7 @@ A primary key names one record. A foreign key links it to a record in another ta
 | Entity | Primary key | Foreign keys | Constraints |
 |---|---|---|---|
 | Member | id | None | Required: role (member or reviewer). The email is required and unique while the account is open. |
+| Place | id | Member | Required: name, town, latitude and longitude. The numbers must be real map positions. |
 
 [Next part of the data model.]
 
