@@ -206,7 +206,7 @@ If Asha misses the "Saved" message, the history is the place to look.
 | A08 | Another member opens the address of Asha's saved answer. | Refuses, without saying that the answer exists | The other member sees "not found" (F19, N06). |
 | A09 | Asha deletes the saved place, but keeps its answers. | Deletes the place's name and exact position. The answers keep only the town. | The place is gone, and the answers are still in the history. |
 
-[Next recovery path.]
+**Status on 31 December 2026:** none of these tests has passed yet, because the app isn't built. A06, A07 and A09 worked in a small trial with only the database and a test server ([results](ARCHITECTURE.md)). They must be run again on the real app.
 
 ## Scope
 - Required for v1: F01 to F05. F06 and F15 are included if the required ones work. The [roadmap](ROADMAP.md) gives the reasons and the demo script.
