@@ -10,4 +10,8 @@
 - Review staged changes and explain any AI-generated code before committing.
 
 ## Verification
-[Record real lint, test and build commands once configured. Until then, check document links, scope and consistency.]
+There are no lint, test or build commands yet, because there is no code. Until then, check these before each commit:
+- Every link between the files works.
+- Every F and N number exists in the requirements.
+- No fact is written in two files. Link to it instead.
+- No secrets, personal data or private links are in the change.
