@@ -314,4 +314,4 @@ The weights and ratings are our own judgement. The score doesn't prove the choic
 - Database: look at MongoDB again if most saved data turns out to be separate documents that never point to each other.
 - Extra tools: add one only when its sign in the last column of its table appears. Try the simpler way first, and write down the result.
 
-[Reasons to reconsider the other choices. Link the decision record.]
+The [decision log](DECISIONS.md) is the place for the final record of each choice.
