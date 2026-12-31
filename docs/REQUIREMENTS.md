@@ -196,6 +196,12 @@ If Asha misses the "Saved" message, the history is the place to look.
 | A03 | The satellite data can't be loaded. | Answers from the planets, the Moon and the stars | Jupiter, with a note that satellites were not checked (F04, N11) |
 | A04 | The network drops after "Find it". | Keeps the form. Asking again is safe, because nothing is stored. | "No answer yet" and "Try again", with every field still filled |
 
+**Version 2:**
+
+| Test | What goes wrong | What the app does | What Asha sees |
+|---|---|---|---|
+| A05 | Asha is logged out and taps "Save". | Saves nothing, and keeps the answer on the phone | "Log in to save this". After login, the same answer is still there to save. |
+
 [Next recovery path.]
 
 ## Scope
