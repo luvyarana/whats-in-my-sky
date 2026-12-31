@@ -135,6 +135,8 @@ Plain HTML and JavaScript is the best choice for version 1 alone. We don't choos
 
 If more than one object fits, the one whose brightness fits the report best comes first. At the demo time Mars is also in the east, but it is dimmer and only 2 degrees up, so Jupiter must come first.
 
+How the light moved also matters. Planets, stars and the Moon seem to stand still, so they are left out if the person says it moved. Satellites cross the sky in a steady line, so they are left out if it turned or went in circles.
+
 The 30 degrees is our first guess. Check it by asking five friends to point out where Jupiter was.
 
 The form checks the details too, but anyone can send a request without the form. So the server refuses a report with no place or direction, with a time in the future, or with a time that has no time zone. It says which field is wrong.
