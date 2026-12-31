@@ -192,6 +192,7 @@ If Asha misses the "Saved" message, the history is the place to look.
 | Test | What goes wrong | What the app does | What Asha sees |
 |---|---|---|---|
 | A01 | The direction is empty. | Searches nothing and keeps the form | A message beside the direction field (F03) |
+| A02 | The light was in the north and moved in circles, so nothing fits. | Names no object | "No match found", and what the app can't check, such as drones and kites. It never says the light is safe (F05, N05). |
 
 [Next recovery path.]
 
