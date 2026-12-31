@@ -84,6 +84,10 @@ The 10 seconds is our first guess. It is twice the 5 seconds allowed for a slow 
 The test ran on one computer. A real phone on a weak network is not tested yet.
 
 ## Data model
+Version 1 saves nothing about a person. Members, places, answers and matches start in version 2, flats in version 4, and claims and verdicts in version 5.
+
+A primary key names one record. A foreign key links it to a record in another table.
+
 | Entity | Primary key | Foreign keys | Constraints |
 |---|---|---|---|
 | [name] | [key] | [references] | [required or unique fields] |
