@@ -99,6 +99,10 @@ A primary key names one record. A foreign key links it to a record in another ta
 | Claim report | id | Claim and member | Required: claim and time. Optional: member, because visitors can send claims too. |
 | Verdict | Claim and version together | Claim and reviewer | Required: Hindi text, English text and source link. |
 
+**One to many:** one member has many places. One place has many answers, and one answer has up to three matches. One claim has many reports and many verdict versions.
+
+**Two changes at once:** if two reviewers save version 2 of the same verdict, only one is saved. The other reviewer sees the new version first, then tries again.
+
 [Next part of the data model.]
 
 [Describe one-to-many relationships and simultaneous updates.]
