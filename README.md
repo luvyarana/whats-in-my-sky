@@ -14,19 +14,19 @@ This web app should give people a clear answer for their own place and time, in 
 
 ## Start here
 
-1. Replace bracketed prompts with your own answers. Remove the CampusFix examples before committing.
-2. Draft [requirements](docs/REQUIREMENTS.md) and a [roadmap](docs/ROADMAP.md).
-3. Compare [technologies](docs/TECH_STACK.md), sketch the [architecture](docs/ARCHITECTURE.md) and agree on [coding practices](docs/BEST_PRACTICES.md).
-4. Update [AI context](AI_CONTEXT.md) and [agent instructions](AGENTS.md). Record [decisions](docs/DECISIONS.md) and [progress](docs/PROGRESS.md).
-5. In a fresh project folder, review the ten files for private information. Run these commands one at a time. Stop before committing if the staged list differs from what you intended.
+New here? Read this page, then the requirements, then the roadmap. Each fact is written in one file, and the other files link to it.
 
-```sh
-git init
-git add README.md AI_CONTEXT.md AGENTS.md docs/*.md
-git status
-git commit -m "Document project scope and AI instructions"
-git log -1 --oneline
-```
+| File | Question it answers |
+|---|---|
+| [Requirements](docs/REQUIREMENTS.md) | What must the app do, how well, and how will we test it? |
+| [Roadmap](docs/ROADMAP.md) | What do we build first, and what comes later? |
+| [Architecture](docs/ARCHITECTURE.md) | How do the phone, the server and the database work together? |
+| [Technology choices](docs/TECH_STACK.md) | Why did we choose these tools, and what did our tests show? |
+| [Engineering practices](docs/BEST_PRACTICES.md) | Which rules do we follow when we write code? |
+| [Decisions](docs/DECISIONS.md) | What did we decide, and when would we change it? |
+| [Progress](docs/PROGRESS.md) | What is finished, and what is next? |
+| [AI context](AI_CONTEXT.md) | What should an AI assistant know right now? |
+| [Agent instructions](AGENTS.md) | How should an AI assistant work here? |
 
 ## Project status
 
