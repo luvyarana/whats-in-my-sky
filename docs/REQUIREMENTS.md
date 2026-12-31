@@ -176,6 +176,16 @@ Asha is a made-up person in a hostel in Bengaluru. These tests follow one light 
 | 2 | Enters the time, east, very bright and not moving (F03) | The filled form | Nothing |
 | 3 | Taps "Find it" (F04) | "Checking the sky", then Jupiter as the first match, with the reason and the age of the data | Nothing |
 
+From version 2, the journey goes on:
+
+| Step | What Asha does | What Asha sees | What is stored |
+|---|---|---|---|
+| 4 | Logs in and taps "Save" (F16, F18) | "Saved", only after the server confirms it | The place, the answer and its matches |
+| 5 | Checks Jupiter in another sky app, then marks the answer as right (F22) | The mark beside the answer | The mark on that answer |
+| 6 | Opens the history the next day (F18) | The answer at the top, with its date, town and mark | Nothing new |
+
+If Asha misses the "Saved" message, the history is the place to look.
+
 [Next acceptance test.]
 
 ## Scope
