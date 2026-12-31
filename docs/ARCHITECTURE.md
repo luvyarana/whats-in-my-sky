@@ -110,6 +110,8 @@ A primary key names one record. A foreign key links it to a record in another ta
 
 **Privacy rule:** only the member can see the exact position of a place. Reviewers and shared cards get the town, never the position or who asked (N06, N07, F26).
 
+**A change that must succeed as a unit:** when a reviewer publishes a verdict, the new version is saved and the claim's status becomes "checked". Both are saved in one transaction, or neither is. Otherwise a claim could say "checked" with no verdict to show.
+
 [Next part of the data model.]
 
 [Describe one-to-many relationships and simultaneous updates.]
