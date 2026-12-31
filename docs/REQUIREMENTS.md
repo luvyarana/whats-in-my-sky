@@ -186,7 +186,14 @@ From version 2, the journey goes on:
 
 If Asha misses the "Saved" message, the history is the place to look.
 
-[Next acceptance test.]
+### Recovery paths
+**Version 1:**
+
+| Test | What goes wrong | What the app does | What Asha sees |
+|---|---|---|---|
+| A01 | The direction is empty. | Searches nothing and keeps the form | A message beside the direction field (F03) |
+
+[Next recovery path.]
 
 ## Scope
 - Required for v1: F01 to F05. F06 and F15 are included if the required ones work. The [roadmap](ROADMAP.md) gives the reasons and the demo script.
