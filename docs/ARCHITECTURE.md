@@ -108,6 +108,8 @@ A primary key names one record. A foreign key links it to a record in another ta
 - If a member deletes their account, all their places, answers and matches go too. Claims they sent stay, but no longer name them.
 - A reviewer who has published a verdict can't be deleted. We close the account and remove the email, so the history of verdicts stays (N14).
 
+**Privacy rule:** only the member can see the exact position of a place. Reviewers and shared cards get the town, never the position or who asked (N06, N07, F26).
+
 [Next part of the data model.]
 
 [Describe one-to-many relationships and simultaneous updates.]
