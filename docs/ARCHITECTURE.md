@@ -112,6 +112,17 @@ A primary key names one record. A foreign key links it to a record in another ta
 
 **A change that must succeed as a unit:** when a reviewer publishes a verdict, the new version is saved and the claim's status becomes "checked". Both are saved in one transaction, or neither is. Otherwise a claim could say "checked" with no verdict to show.
 
-[Next part of the data model.]
+**Result on 31 December 2026** (PostgreSQL 16, made-up data):
 
-[Describe one-to-many relationships and simultaneous updates.]
+| What we tried | Result |
+|---|---|
+| Answer with no brightness | Saved |
+| Answer with no direction | Refused |
+| Answer that uses another member's place | Refused |
+| Verdict with no source | Refused |
+| Publish a verdict, but the status change fails | Nothing saved, and the claim is still waiting |
+| Two reviewers save version 2 at the same moment | One saved, one refused |
+| Delete a member | No places, answers or matches left. Their claim reports stay without a name. |
+| Delete a reviewer who published a verdict | Refused. Closing the account worked, and the verdicts stayed. |
+
+Not tested: the flat record, and the privacy rule. The privacy rule needs the real server, with one test account for each role.
