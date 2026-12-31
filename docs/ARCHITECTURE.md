@@ -122,6 +122,8 @@ A primary key names one record. A foreign key links it to a record in another ta
 | Verdict with no source | Refused |
 | Publish a verdict, but the status change fails | Nothing saved, and the claim is still waiting |
 | Two reviewers save version 2 at the same moment | One saved, one refused |
+| Delete a place, but keep its answers | Two answers stayed with only the town. The place's name and position were gone. |
+| Delete a place and its answers | The place, its answer and its match were gone |
 | Delete a member | No places, answers or matches left. Their claim reports stay without a name. |
 | Delete a reviewer who published a verdict | Refused. Closing the account worked, and the verdicts stayed. |
 
