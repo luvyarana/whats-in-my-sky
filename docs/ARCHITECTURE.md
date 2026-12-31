@@ -103,6 +103,11 @@ A primary key names one record. A foreign key links it to a record in another ta
 
 **Two changes at once:** if two reviewers save version 2 of the same verdict, only one is saved. The other reviewer sees the new version first, then tries again.
 
+**Deletion rule:**
+- If a member deletes a place, its answers and matches go too. The app first says how many answers will be deleted.
+- If a member deletes their account, all their places, answers and matches go too. Claims they sent stay, but no longer name them.
+- A reviewer who has published a verdict can't be deleted. We close the account and remove the email, so the history of verdicts stays (N14).
+
 [Next part of the data model.]
 
 [Describe one-to-many relationships and simultaneous updates.]
