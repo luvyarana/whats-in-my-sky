@@ -6,7 +6,7 @@
 - Never write a place or a description in the log.
 - Every screen handles loading, empty results, errors and retries. The [first screen](ARCHITECTURE.md#the-screen) is the example to follow. Never show "Saved" before the server confirms it.
 - Write every message in Hindi and English, and never say that a light is safe (N05, N10).
-- For each requirement, test success, invalid input and denied access where relevant.
+- For each requirement, test success, invalid input and denied access where relevant. Start with the [acceptance tests](REQUIREMENTS.md#acceptance-tests).
 - Review staged changes and explain any AI-generated code before committing.
 
 ## Verification
