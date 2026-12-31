@@ -100,28 +100,7 @@ Version 1 is F01 to F05. Each part has a decision, an open question or a reason 
 
 Plain HTML and JavaScript is the best choice for version 1 alone. We don't choose it because version 2 adds saved lists and version 4 adds a drawing screen, and we would have to rebuild the form.
 
-**One screen in four states:** "What is that light?"
-
-```text
- EMPTY                   LOADING                 SUCCESS                 FAILURE
-+---------------------+ +---------------------+ +---------------------+ +---------------------+
-| What is that light? | | What is that light? | | Most likely:        | | No answer yet       |
-|                     | |                     | | JUPITER             | | The network dropped.|
-| Place   [ choose  ] | | Place   Bengaluru   | | East, 15 degrees up | | Your details are    |
-| Time    [ now     ] | | Time    10:30 PM    | |                     | | still here.         |
-| Side    [ choose  ] | | Side    East        | | Why: very bright,   | |                     |
-| Bright? [ skip    ] | |                     | | not moving, same    | | Place   Bengaluru   |
-|                     | | Checking the sky... | | side of the sky     | | Time    10:30 PM    |
-| [ Find it ]         | | [ Find it ] (off)   | | [ Ask about another]| | [ Try again ]       |
-+---------------------+ +---------------------+ +---------------------+ +---------------------+
-```
-
-| State | What the app must do |
-|---|---|
-| Empty | Say which fields are needed: place, time and direction. If one is missing, show the error beside it and search nothing (F03). |
-| Loading | Keep what the person typed, and ignore a second tap. |
-| Success | Show up to three matches with reasons (F04) and the age of the data (N04). "No match found" is also an answer, not a failure (F05). |
-| Failure | Keep every field and offer "Try again". Asking twice does no harm, because version 1 saves nothing. If only one data source fails, answer from the rest and name what is missing (N11). |
+The screen and its four states are in the [architecture](ARCHITECTURE.md#the-screen).
 
 ### The backend
 **What the server does in version 1:** for each report it checks the details, works out what was in the sky, and answers. Sometimes it must first wait for satellite data or a place search. There is no live communication and no machine learning.
