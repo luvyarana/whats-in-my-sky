@@ -93,6 +93,7 @@ A primary key names one record. A foreign key links it to a record in another ta
 | Member | id | None | Required: role (member or reviewer). The email is required and unique while the account is open. |
 | Place | id | Member | Required: name, town, latitude and longitude. The numbers must be real map positions. |
 | Answer | id | Member and place. The place must belong to the same member. | Required: time, direction from 0 to 359, and request ID. The request ID is unique for each member. Optional: height, brightness, colour, movement, mark (right or wrong) and share code. |
+| Match | Answer and rank together | Answer | Required: object name and reason. The rank is 1, 2 or 3. |
 
 [Next part of the data model.]
 
