@@ -201,6 +201,7 @@ If Asha misses the "Saved" message, the history is the place to look.
 | Test | What goes wrong | What the app does | What Asha sees |
 |---|---|---|---|
 | A05 | Asha is logged out and taps "Save". | Saves nothing, and keeps the answer on the phone | "Log in to save this". After login, the same answer is still there to save. |
+| A06 | Asha taps "Save" twice, or the reply is lost and the phone tries again. | Uses the same request ID, so only one answer is stored | "Saved", and one answer in the history |
 
 [Next recovery path.]
 
