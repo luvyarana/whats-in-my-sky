@@ -30,4 +30,8 @@ New here? Read this page, then the requirements, then the roadmap. Each fact is 
 
 ## Project status
 
-[Describe what actually works. At Step 21 only the documents are ready. Add tested installation and run commands later.]
+Only the planning documents exist. The app is not built yet, so there is nothing to install or run. Small trials helped us compare the tools, and their results are in the [technology](docs/TECH_STACK.md) and [architecture](docs/ARCHITECTURE.md) files.
+
+The progress, decisions, AI context and agent instructions files still have template prompts to fill in.
+
+**Who keeps this accurate:** Luvya Rana. Progress changes after every work day. The requirements and the architecture change when the plan changes.
