@@ -4,7 +4,8 @@
 - Validate input and permissions on the server, even if the form has already checked them. The [request path](ARCHITECTURE.md#request-path) lists what it refuses. Keep credentials outside Git (N15).
 - Keep every time with its time zone, and run the tests with the server set to UTC. A wrong time zone once named Venus instead of Jupiter.
 - Never write a place or a description in the log.
-- Define how the interface handles loading, empty results, errors and retries.
+- Every screen handles loading, empty results, errors and retries. The [first screen](ARCHITECTURE.md#the-screen) is the example to follow. Never show "Saved" before the server confirms it.
+- Write every message in Hindi and English, and never say that a light is safe (N05, N10).
 - For each requirement, test success, invalid input and denied access where relevant.
 - Review staged changes and explain any AI-generated code before committing.
 
