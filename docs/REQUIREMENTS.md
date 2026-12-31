@@ -194,6 +194,7 @@ If Asha misses the "Saved" message, the history is the place to look.
 | A01 | The direction is empty. | Searches nothing and keeps the form | A message beside the direction field (F03) |
 | A02 | The light was in the north and moved in circles, so nothing fits. | Names no object | "No match found", and what the app can't check, such as drones and kites. It never says the light is safe (F05, N05). |
 | A03 | The satellite data can't be loaded. | Answers from the planets, the Moon and the stars | Jupiter, with a note that satellites were not checked (F04, N11) |
+| A04 | The network drops after "Find it". | Keeps the form. Asking again is safe, because nothing is stored. | "No answer yet" and "Try again", with every field still filled |
 
 [Next recovery path.]
 
