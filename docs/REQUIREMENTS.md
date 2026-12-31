@@ -166,6 +166,11 @@ The numbers are targets for the first version, not measurements.
 - N17: Night use. A dark screen with text contrast of at least 4.5 to 1. Measure with Chrome's Lighthouse.
 - Access: Visitors can read answers, shared cards and published verdicts. Members can read and change only their own places, flats, answers and marks. Reviewers can read waiting claims and failed matches and publish verdicts, but they can't see saved places. Test each rule by calling the API as a visitor, two different members and a reviewer.
 
+## Acceptance tests
+Asha is a made-up person in a hostel in Bengaluru. These tests follow one light that Asha saw on 30 December 2026 at 10:30 PM. Each one passes only if everything in its row is true.
+
+[Next acceptance test.]
+
 ## Scope
 - Required for v1: F01 to F05. F06 and F15 are included if the required ones work. The [roadmap](ROADMAP.md) gives the reasons and the demo script.
 - Deferred:
