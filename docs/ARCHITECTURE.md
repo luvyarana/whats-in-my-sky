@@ -97,6 +97,7 @@ A primary key names one record. A foreign key links it to a record in another ta
 | Flat | id | Place | Required: floor, window side and building outline. Optional: height of the building, marked as an estimate if we guessed it. |
 | Claim | id | None | Required: text, which is unique, and status (waiting, checked, withdrawn or hidden). |
 | Claim report | id | Claim and member | Required: claim and time. Optional: member, because visitors can send claims too. |
+| Verdict | Claim and version together | Claim and reviewer | Required: Hindi text, English text and source link. |
 
 [Next part of the data model.]
 
