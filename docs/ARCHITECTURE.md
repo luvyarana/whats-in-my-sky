@@ -95,6 +95,7 @@ A primary key names one record. A foreign key links it to a record in another ta
 | Answer | id | Member and place. The place must belong to the same member. | Required: time, direction from 0 to 359, and request ID. The request ID is unique for each member. Optional: height, brightness, colour, movement, mark (right or wrong) and share code. |
 | Match | Answer and rank together | Answer | Required: object name and reason. The rank is 1, 2 or 3. |
 | Flat | id | Place | Required: floor, window side and building outline. Optional: height of the building, marked as an estimate if we guessed it. |
+| Claim | id | None | Required: text, which is unique, and status (waiting, checked, withdrawn or hidden). |
 
 [Next part of the data model.]
 
