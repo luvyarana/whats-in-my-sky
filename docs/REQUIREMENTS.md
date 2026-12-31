@@ -204,6 +204,7 @@ If Asha misses the "Saved" message, the history is the place to look.
 | A06 | Asha taps "Save" twice, or the reply is lost and the phone tries again. | Uses the same request ID, so only one answer is stored | "Saved", and one answer in the history |
 | A07 | The database fails after the place is written, but before the answer is. | Undoes the place, so nothing is stored | "We couldn't save it. Try again, it won't be saved twice." It never says "Saved". |
 | A08 | Another member opens the address of Asha's saved answer. | Refuses, without saying that the answer exists | The other member sees "not found" (F19, N06). |
+| A09 | Asha deletes the saved place, but keeps its answers. | Deletes the place's name and exact position. The answers keep only the town. | The place is gone, and the answers are still in the history. |
 
 [Next recovery path.]
 
