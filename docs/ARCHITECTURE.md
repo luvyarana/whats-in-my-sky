@@ -55,6 +55,15 @@ If the reply is lost, the person can simply ask again. Nothing was saved, so not
 | Success | Show up to three matches with reasons (F04) and the age of the data (N04). "No match found" is also an answer, not a failure (F05). |
 | Failure | Keep every field and offer "Try again". Asking twice does no harm, because version 1 saves nothing. If only one data source fails, answer from the rest and name what is missing (N11). |
 
+### The matching rule
+The server names an object only if it was above the horizon, and within 30 degrees of the reported direction, at that moment. If nothing fits, it answers "no match found" (F05, N05). It checks the planets, the Moon, bright stars and satellites.
+
+If more than one object fits, the one whose brightness fits the report best comes first. At the demo time Mars is also in the east, but it is dimmer and only 2 degrees up, so Jupiter must come first.
+
+How the light moved also matters. Planets, stars and the Moon seem to stand still, so they are left out if the person says it moved. Satellites cross the sky in a steady line, so they are left out if it turned or went in circles.
+
+The 30 degrees is our first guess. Check it by asking five friends to point out where Jupiter was.
+
 ### Version 2: save the answer
 This request goes all the way to the database and back (F18). `POST /api/answers`
 

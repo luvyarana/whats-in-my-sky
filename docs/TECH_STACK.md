@@ -105,20 +105,7 @@ The screen and its four states are in the [architecture](ARCHITECTURE.md#the-scr
 ### The backend
 **What the server does in version 1:** for each report it checks the details, works out what was in the sky, and answers. Sometimes it must first wait for satellite data or a place search. There is no live communication and no machine learning.
 
-**One server rule:** the server names an object only if it was above the horizon, and within 30 degrees of the reported direction, at that moment. If nothing fits, it answers "no match found" (F05, N05).
-
-**The data it checks:**
-- From the person: the place, the time with its time zone, and the direction.
-- From the sky: where the planets, the Moon, bright stars and satellites were at that moment.
-- The age of the satellite data (N04).
-
-If more than one object fits, the one whose brightness fits the report best comes first. At the demo time Mars is also in the east, but it is dimmer and only 2 degrees up, so Jupiter must come first.
-
-How the light moved also matters. Planets, stars and the Moon seem to stand still, so they are left out if the person says it moved. Satellites cross the sky in a steady line, so they are left out if it turned or went in circles.
-
-The 30 degrees is our first guess. Check it by asking five friends to point out where Jupiter was.
-
-The form checks the details too, but anyone can send a request without the form. So the server refuses a report with no place or direction, with a time in the future, or with a time that has no time zone. It says which field is wrong.
+The rule it follows is in the [architecture](ARCHITECTURE.md#the-matching-rule).
 
 **It can fail in two ways:**
 
